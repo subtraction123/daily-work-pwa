@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T11:15:00+08:00",
+  "lastUpdated": "2026-12-14T09:34:51+08:00",
   "modules": {
     "digital-news": {
       "title": "数字化资讯",
@@ -8,27 +8,27 @@
       "articles": [
         {
           "id": "dn-001",
-          "title": "企业世界模型全球首发：AI 从猜答案走向推演经营，重定义下一代 ERP",
-          "summary": "融和科技 12 月 5 日在北京发布全球首个企业世界模型 RonWorldModel，以三层九域架构为 AI 立规矩，让经营决策可归因、可审计、可受控，被视为 ERP 从记录交易走向推演判断的分水岭。",
-          "source": "中国商报网 / 同花顺财经（2026-12-06）",
-          "time": "2026-12-13",
-          "content": "## AI 会不会生成内容，已经不是问题的关键\n\n2026 年 12 月 5 日，由融和科技、北京企业联合会、正和岛 AI 部落联合主办的企业世界模型全球首发暨 AI 时代央国企经营管理变革论坛在北京举行。会上融和科技宣布全新战略定位为企业世界模型与经营管理智能体提供商，并发布全球首个企业世界模型 RonWorldModel。这场发布会释放的信号很清晰：在十五五全面实施人工智能+行动的背景下，中国企业 AI 正从内容生成的浅水区，迈向经营决策推演的深水区。\n\n### 为什么 CFO 不敢用生成式 AI 做决策\n\n当前生成式 AI 在千行百业快速铺开，但在最核心的企业经营决策领域，大模型固有的幻觉与不可归因特性，让众多 CFO 和央国企掌舵人望而却步。融和科技董事长兼 CEO 廖继全在主题演讲中点破了症结：大语言模型基于概率生成，答案可能对，但企业无法追问这个结论到底是推演出来的还是碰巧猜对的。面对穿透式监管和复杂的经济环境，CFO 需要的不是泛泛的生成式 AI，而是以数据安全、逻辑可解释、决策可追溯为基础的可信 AI。\n\n### 三层九域：为 AI 立下规矩\n\n据现场演示，RonWorldModel 由三层九域模型构成。基础认知层包含对象、关系、流程、事件，负责锚定企业真实业务结构；管理控制层包含指标与目标、状态、规则，约束 AI 的运行边界；决策执行层包含推演、行动，支撑未来判断。在这一架构下，AI 的每一句话都必须以企业规则和约束为依据，说对了可以归因，说错了也能精准定位到出错的那条约束，真正做到可信不是不犯错，而是错了能被找到、过程可审计、行动可受控。\n\n### 下一代 ERP 的四层结构\n\n有了认知底座，融和科技给出下一代 ERP 的四层答案：底层是 ROMP9 云原生加 AI 原生技术底座；核心是 RonWorldModel 语义与推演底座；上层是具备规划、感知、协作、工具、学习五维能力的 L4 级企业管理智能体 RonAgent；前端是把智能体部署到真实业务现场的六类业财数字员工 RonClaw，覆盖财务、采购、费控、资金、税务等岗位。现场演示显示，该系统能在供应链中断时快速生成可执行替代方案，在定价促销时先模拟后执行，在现金流预测时提前发现缺口。\n\n### 对企业管理者的三点启示\n\n第一，AI 落地的胜负手正从模型能力转向企业数据治理与规则沉淀，没有干净的业务本体，再强的模型也只能猜。第二，可解释、可审计正在成为企业 AI 的准入门槛，尤其在金融和央国企。第三，判断取舍与责任最终仍由管理者承担，AI 的角色是丰富信息维度、推演备选方案、补齐思考盲区，而非替人拍板。"
+          "title": "Zoho 展示 CRM 与研产协同：制造企业的客户数据如何进入创新主线",
+          "summary": "在 12 月 3 日至 4 日的工业 AI 峰会上，Zoho 展示 CRM 如何贯通线索、订单、交付与售后，并向 ERP、PLM 延伸，让客户反馈真正进入研发与产品创新。",
+          "source": "Zoho 中国（2026-12-03）",
+          "time": "2026-12-14",
+          "content": "## 研发数字化之后，客户数据常常仍是短板\n\n2026 年 12 月 3 日至 4 日，工业 AI 与产品创新数字化国际峰会在深圳举行。Zoho 在展台展示的重点不是又一个聊天机器人，而是 CRM 的客户数据贯通与研产协同能力。对制造企业而言，设计、工艺和制造环节的系统陆续接通后，市场端却仍靠表格、邮件和个人经验维系，客户数据反而成为数字化链条中最薄弱的一段。\n\n### 一份客户档案，贯穿五个业务环节\n\nZoho CRM 的做法是把线索、客户、商机、订单和售后服务放进同一条记录。从线索录入、商机推进到订单签订、售后工单，每个环节的信息都沉淀在同一份档案里，销售、市场和服务团队看到的是同一份事实。与 ERP、PLM 对接后，客户提出的需求变化和售后反馈的问题可以传回产品端，研发排产和海外布局也能据此调整。这使客户数据从部门资产变成产品创新的输入。\n\n### AI 先减少重复录入，再辅助判断\n\n现场展示中，内置的 Zia 智能体承担线索初筛、跟进提醒和销售洞察整理，首先减少的是销售人员的重复录入。这个切入点并不炫酷，却比直接让 AI 自动签单更现实。多币种、多时区和全球自建数据中心，则支撑同一套系统在总部与海外分支机构之间使用，避免经销与直销各记一套账。\n\n### 对数字化选型的三点启示\n\n第一，先检查客户主数据是否统一，再谈 AI 洞察；如果线索、订单和工单彼此割裂，模型只会更快地放大错误。第二，CRM 的价值不止于销售管理，它应能把需求变化、质量投诉和交付问题反馈给研发及交付环节。第三，全球化系统要同时考虑数据驻留、币种、时区和本地合规，不能只比较功能清单。制造企业数字化的下一程，不是系统越多越好，而是让同一条客户事实在研产供销服之间顺畅流动。"
         },
         {
           "id": "dn-002",
-          "title": "晨鸣集团启动用友 ERP 项目：造纸龙头以全链条打通夯实数据底座",
-          "summary": "12 月 2 日晨鸣集团与用友网络签署战略协议启动 ERP 项目，聚焦打通采购、生产、仓储、销售、财务全链条，强调这是一把手工程与全员工程，推动标准统一、数据同源。",
-          "source": "新浪财经 / 晨鸣集团（2026-12-02）",
-          "time": "2026-12-13",
-          "content": "## 造纸龙头为何在这个时点上 ERP\n\n2026 年 12 月 2 日，晨鸣集团 ERP 项目启动会暨签约仪式举行。集团副总经理刘培吉与用友网络助理总裁、山东区总经理刘瀛分别代表双方签署战略协议。这不是一次孤立的系统采购，而是晨鸣集团落实一二五战略、推进管理变革、提升多基地运营管控能力的重要举措，也是加快数字化转型、夯实高质量发展数据底座的具体行动。\n\n### 项目目标：五个环节一条链\n\n按照披露信息，项目将聚焦打通采购、生产、仓储、销售、财务全链条，推动标准统一、数据同源，以真实数据支撑经营决策，持续提升集团精细化管理和协同运营水平。对造纸这类重资产、多基地、流程长的行业而言，五个环节的数据一旦割裂，管理层看到的经营全景就会出现时滞和失真。把链条打通，本质上是把分散在各基地、各部门的事实收敛为同一份可信数据。\n\n### 一把手工程与全员工程\n\n刘培吉在会上强调，ERP 项目既是一把手工程，也是全员工程。各部门要统一思想、压实责任、严守节点、保证质量，主动站在集团整体角度梳理流程、提出需求，敢于打破原有习惯和局部利益。这句话点出了 ERP 项目最常见的失败根源：业务部门把流程改造当成信息部门的事，需求在局部利益中被稀释，最终系统只是把线下的混乱照搬到了线上。\n\n### 落地方法论：贴近场景加知识转移\n\n用友方面表示，团队将结合造纸行业和多基地运营特点，深入基地、车间和仓库了解业务场景，做好方案设计和落地服务，并加强知识转移，帮助晨鸣培养自主运维骨干。这一承诺值得关注——ERP 上线只是起点，能否形成自主运维和持续优化的能力，决定了系统三年后是资产还是包袱。\n\n### 可复用的经验\n\n对同类制造企业，这个项目提供三条参考：一是 ERP 建设必须与战略和管控模式对齐，先想清楚要多基地怎样管，再谈系统怎么配；二是主数据和流程标准要在项目早期统一，否则数据同源无从谈起；三是把知识转移和人才培养写进项目目标，避免长期依赖供应商。数字化转型从来不是买一套软件，而是重塑一套可运转的管理机制。"
+          "title": "60 天上线 MES：中小制造企业如何把数字化做成可执行的节点",
+          "summary": "江苏淮励拓与固美特启动钣金 ERP、MES 项目，计划 12 月 14 日全面上线。项目把料号整理、服务器部署、全岗位培训和正式上线拆成明确节点，为中小企业提供了紧凑而不冒进的样本。",
+          "source": "固美特科技项目动态（2026-12）",
+          "time": "2026-12-14",
+          "content": "## 数字化项目最怕只有口号，没有节点\n\n江苏淮励拓新能源科技有限公司近日召开 MES 系统启动大会，携手深圳市固美特科技有限公司推进钣金 ERP 与 MES 对接。项目从 2026 年 11 月 19 日启动，计划 12 月 14 日全面上线，2027 年 1 月 15 日正式结案。约 60 天的实施周期并不宽裕，因此每一个节点的含义都被明确下来。\n\n### 先把物料体系做清楚\n\n按照实施计划，服务器部署和基础数据准备已经完成，当前核心是技术基础料号整理与核对，搭建清晰的物料体系。对钣金制造而言，料号、BOM、工序和计量单位如果混乱，MES 上线后只会把错误执行得更快。项目先做数据准备，再做全岗位培训，最后切换正式运行，顺序符合制造系统落地的基本规律。\n\n### 培训覆盖全岗位，而不是只培训管理员\n\n固美特于 12 月 3 日开展系统培训，覆盖全岗位操作。这个细节值得关注：MES 的最终用户是计划员、仓管、操作工、质检和管理人员，如果只有信息化部门懂系统，一线仍用纸单兜底，数据就会重新失真。让各岗位理解流程、知道异常如何反馈，才是系统能否真正运行的关键。\n\n### 管理层需要给出清晰边界\n\n企业方在启动会上提出，MES 用于管控生产过程与品质，要与金蝶 ERP 对接；今后持续推进系统化、流程化、制度化，减少对个人经验的依赖，让流程和数据说话。这实际上定义了项目边界：不是一次大而全的管理革命，而是先把生产过程与品质管起来，再逐步完善。\n\n### 可复制的实施经验\n\n中小企业引进 MES，常见误区是一上来追求功能齐全、自动排产和 AI 质检，结果基础数据没准备好，项目不断延期。更稳妥的路径是：选一条典型产线或一个车间，统一物料与工艺数据，完成关键岗位培训，设定明确上线日，再用首月运行问题清单持续优化。数字化不是上线那天结束，而是从那天开始接受真实业务检验。"
         },
         {
           "id": "dn-003",
-          "title": "从板材损耗 8% 降到 3.2%：MES 与 ERP 打通的车间账怎么算",
-          "summary": "廊坊家具企业把板材损耗率从 8% 降到 3.2%、汉旗电子打通 MES 与 ERP 让订单交付周期缩短 18%、春禾时装用吊挂 MES 把效率提升 25%，2026 年的智能制造已从单机改造走向全链协同。",
-          "source": "一道科技 / 行业资讯（2026-12-03）",
-          "time": "2026-12-13",
-          "content": "## 数字不会说谎：三组真实的改善数据\n\n2026 年 12 月的一组行业案例给出了智能制造的量化答案。在霸州市伊曼双新家具智能生产车间，板材损耗率由 8% 降至 3.2%，单班产能提升 35%，今年 1 至 9 月产量突破 220 万套、同比增长 35%。汉旗电子科技打通 MES 生产管理系统与 ERP 资源管理系统后，订单交付周期缩短 18%，2026 年前 10 个月产值同比增长 23%。宁波春禾时装上线吊挂 MES 与 AI 平台后，生产效率提升 25%、研发周期缩短 80% 以上、生产成本下降 40%。\n\n### 政策端：技改投资带动系统打通\n\n廊坊市今年前三季度规上工业增加值同比增长 5.7%，工业技改投资同比增长 47.7%、增速居河北全省首位。当地坚持把工业作为稳增长、培育新动能的主要领域，同步推进传统产业数字化、绿色化改造。这组数据说明，系统打通往往不是企业单点的自觉，而是政策、竞争与订单压力共同作用的结果。\n\n### 集成端：ERP 与 MES 对齐才有交付周期\n\n汉旗电子的案例尤其值得拆解。改造成效的前提不是多买几台设备，而是把物料、工序、产能与交期字段对齐。如果软件开发阶段各系统各说各话，智能看板只会把混乱显示得更清楚。ERP 管资源与计划，MES 管执行与过程，两者之间的主数据、编码规则和状态口径必须一致，交付周期的缩短才可能发生。这也是为什么很多企业上了系统却看不到效益——问题出在集成层，而非功能层。\n\n### 小单端：吊挂 MES 接住碎片化订单\n\n春禾时装主攻海外高端设计师品牌定制，订单大多不足百件、部分仅一两件，几千个版型同步生产。过去靠手写计划与表格排单，工序出错极易返工漏单。改造后裁片挂上智能衣架沿轨道流转，订单、物料、排单、成本数据全面打通，海外客户还能远程查看订单全流程溯源。碎片化订单是很多中国制造的常态，能接住小单的系统才算真正落地。\n\n### 从人找料到系统算料\n\n中兴通讯南京滨江基地的立体分拣中心高 17.5 米、27 层货架、近 10 万个标准料箱，仓储优化智能体在后半夜按第二天生产订单提前编排物料。这标志着数据应用从记录走向预测。综观这些案例，智能制造已从单机改造迈向全链协同：用软件开发把生产工单、设备状态与质检规则做成可复用组件，用数字化系统开发把数据治理、系统集成与私有化部署串成底座，让每一条改善都可核算、可追溯。"
+          "title": "ERP、MES、CRM、WMS 如何协同：先画清三条数据流，再谈平台化",
+          "summary": "简道云研究局梳理五类系统的分工：CRM 管客户、ERP 管资源计划、MES 管现场执行、WMS 管仓储作业。真正的难点不是采购软件，而是统一订单、物料和库存三条主数据流。",
+          "source": "简道云零代码研究局（2026-12）",
+          "time": "2026-12-14",
+          "content": "## 系统越多，不等于协同越好\n\nERP、OA、MES、CRM、WMS 是企业数字化中最常见的五类系统，但很多企业上完系统后仍要重复导表、核对数据和追进度。问题通常不在某个软件功能不足，而在系统之间的数据流没有设计清楚。对制造企业而言，至少要先打通客户订单、生产计划和库存作业三条主线。\n\n### 第一条流：CRM 到 ERP 的订单流\n\n销售人员通过 CRM 管理客户、跟进商机，客户确定合作后，合同和订单信息进入 ERP。ERP 根据订单、库存和能力安排采购、生产与资源计划。如果订单还在 CRM 和 Excel 各维护一份，销售承诺的交期就无法成为生产计划的可靠输入。统一客户、物料、价格和交期字段，是这条流的起点。\n\n### 第二条流：ERP 到 MES 的执行流\n\nERP 制定生产计划并向车间下达任务，MES 记录工单执行、工序进度、报工和质量异常，再把实际执行情况反馈给 ERP。两者并不是替代关系：ERP 回答资源如何统筹，MES 回答现场发生了什么。很多项目只做 ERP 到 MES 的下发，不做执行反馈，计划与现场就会长期两张皮。\n\n### 第三条流：ERP 到 WMS 的库存流\n\nERP 根据采购、生产和销售形成库存需求，WMS 执行入库、出库、移库和盘点。账实一致不仅依赖仓库扫码，还依赖统一的物料编码、库位规则和单位换算。若 ERP 按米管理、仓库按卷管理，又没有换算关系，库存准确率就无从谈起。\n\n### 给管理者的落地建议\n\n不要先问要不要建一个超级中台，先问订单、工单和库存能否在系统间自动流转。可以用一张接口清单检查每条流的来源系统、目标系统、字段负责人、更新频率和异常处理方式。数字化建设的终点不是拥有多少套系统，而是让流程规范、部门协同、经营数据透明，并且这些结果可以被日常使用而非项目验收时展示。"
         }
       ]
     },
@@ -39,19 +39,19 @@
       "articles": [
         {
           "id": "ia-001",
-          "title": "DTC 将贡献 CPG 半数营收：2026 快消行业的价值重构与七大趋势",
-          "summary": "行业报告预测 DTC 渠道到 2026 年将贡献快消品高达 50% 的营收，零售媒体市场规模达 2039 亿美元。DTC 正从销售渠道升级为数据引擎，重塑品牌与消费者的关系。",
-          "source": "中研网 / APPWRK CPG Trends 2026",
-          "time": "2026-12-13",
-          "content": "## 从唯流量论到品牌内核\n\n2026 年的快消行业正在经历一场价值重构。中研网行业分析指出，AI 与大数据已贯穿产品研发、生产、营销全链条，企业通过消费数据洞察预测趋势，用智能算法优化供应链动态补货模型，借助虚拟试妆、AR 试香提升体验。行业告别唯流量论，回归品牌内核与长期价值，数智化能力成为企业核心竞争力的关键分水岭。\n\n### 趋势一：DTC 从渠道变成数据引擎\n\nAPPWRK 的 2026 CPG 趋势报告给出了更激进的判断：DTC 渠道到 2026 年将贡献高达 50% 的整体营收。更关键的是定位转变——DTC 不再只是卖货渠道，而是品牌掌握消费者关系的数据引擎。订阅模式与用户终身价值（LTV）的测算，让品牌第一次能精确计算获客成本与长期回报。技术架构上，无头（Headless）架构与单体架构的选择，直接决定了品牌能否灵活组合前端触点与后端能力。\n\n### 趋势二：AI 从工具走向自主购买者\n\n22% 的购物者已在使用 ChatGPT 等 AI 工具做产品调研，这让生成式引擎优化（GEO）成为新的竞争优先级——品牌不仅要被人看到，还要被 AI 推荐。报告还提出代理式商务（Agentic Commerce）概念：未来 AI 可能代替消费者完成比价与下单，品牌的营销对象从人扩展到机器。\n\n### 趋势三到七：可持续、零售媒体与自有品牌\n\n可持续产品增速接近传统产品的 6 倍，欧盟反漂绿法规让模糊的环保宣称变成法律风险。零售媒体网络已是 2039 亿美元市场、同比增长 14%，但衡量归因仍是痛点。86% 的美国快消销售额来自全渠道购物者，但过半人觉得品牌体验缺乏个性。自有品牌店铺品牌销售额较 2022 年增长 101 亿美元，中间价位品牌被挤压。GLP-1 类药物正在悄悄重塑零食与饮料的需求结构。\n\n### 资本逻辑的切换\n\n资本市场已从唯规模论转向唯价值论，2025 年全年有 18 家大快消公司成功 IPO，较 2024 年增加 10 家。并购整合与产业协同成为核心逻辑，头部企业通过收购新兴品牌填补细分市场空白。对品牌方而言，2026 年奖励的不是追逐每一个风口的玩家，而是根据自身成熟度搭建合适数字基础设施的企业。"
+          "title": "消费企业的 AI 预算正在变脸：从买工具、提效率转向买结果、看收益",
+          "summary": "2026 国民消费大会传递出明确信号：消费企业不再满足于 AI 提供建议，而是要求技术投入与经营收益挂钩，数字劳动力要能接下可验收的工作结果。",
+          "source": "人民网 / 2026 国民消费大会（2026-12-08）",
+          "time": "2026-12-14",
+          "content": "## AI 采购的评价标准正在改变\n\n12 月 8 日，2026 国民消费大会在北京举行。会上多位业内人士提到，随着企业数字化和智能化预算提升，需求正从提效转向要结果。过去买一个 AI 工具，只要证明内容生成更快、报表制作更省时间，就容易通过；现在管理层更关心这笔投入与经营收益是什么关系，是否能承接可验收的任务。这一变化对消费行业的数字化建设影响深远。\n\n### 从辅助建议到可验收交付\n\n以消费券为例，一张券的生命周期连接前台运营、后台研发、核销后的客服和最终复购。如果 AI 只在某个环节写文案、做问答，价值上限有限；如果能参与选品、人群触达、核销异常处理和复购分析，并接受转化率、核销率、客诉率等指标检验，才更接近经营结果。数字劳动力的价值不在于像人一样聊天，而在于能稳定完成一段业务闭环。\n\n### 组织重构比模型选择更关键\n\n业内建议分三个阶段推进：先理解企业内部复杂业务环境，再重构人机协作组织，最后把 AI 能力与经营目标挂钩。让人定义边界、让智能体组织执行，是正在形成的协作模式。数字劳动力需要理解企业理念、沉淀数据和业务规则，才能从辅助角色逐步成长为创收力量。\n\n### 消费行业的三笔账\n\n第一笔是收入账：AI 是否提升转化、复购或客单价，而不只是内容产量。第二笔是成本账：节省的人工和物料，是否覆盖模型、系统集成和持续运营费用。第三笔是风险账：错误推荐、过度触达和数据滥用，会不会伤害品牌与用户信任。\n\n### 趋势判断\n\n消费企业的 AI 能力演进，会从辅助给建议走向与经营目标挂钩。短期最值得投入的，不是最耀眼的通用大模型，而是那些数据基础较好、规则清晰、结果可衡量的场景，例如会员运营、需求预测、补货建议和客服质检。先把一个场景做到可验收，再复制到更多场景，比全面铺开更容易形成真实回报。"
         },
         {
           "id": "ia-002",
-          "title": "实效型 AI 落地快消：从灯塔工厂看 2026 至 2030 的规模化黄金期",
-          "summary": "施耐德电气以灯塔工厂经验赋能快消行业，某啤酒企业实现 20% 物料节约、某乳业设备利用率提升 17%；罗克韦尔报告显示质量改进与成本削减是 CPG 数字化转型两大核心目标。",
-          "source": "中国日报网财经 / 罗克韦尔自动化报告",
-          "time": "2026-12-13",
-          "content": "## AI 能不能创造价值，取决于底座是否扎实\n\n施耐德电气工业自动化行业业务拓展团队负责人王培栋指出，AI 技术的创新应用能为消费品行业的质量控制、生产运维、供应链管理带来改进，但 AI 能否创造价值的关键，在于企业是否已具备坚实的数智化和自动化基础，是否准备好数据、架构与组织机制。只有这些基础能力具备后，AI 才能真正融入业务场景，从试点走向规模化。这一定调，为喧嚣的 AI 热潮降了温。\n\n### 灯塔工厂的可量化收益\n\n施耐德法国勒沃德勒伊工厂通过系统部署 AI 应用，在多个类别获得世界经济论坛灯塔工厂称号。在其赋能的案例中，某跨国啤酒企业用 AI 智能控制硅藻土添加泵开度，由模型输出全局最优添加策略，替代人工或公式设定，在确保安全与品质前提下实现 20% 物料节约和 15% 生产效率提升。亚洲某大型乳业项目针对均质机、离心机等关键设备部署预测性维护顾问方案，实现设备利用率提升 17%、维护成本降低 35%、意外宕机率减少 80%、生产效率提升 15%。这些数字的共同点是可核算、可归因。\n\n### CPG 行业把质量改进摆在首位\n\n罗克韦尔自动化 2025 智能制造现状报告 CPG 版显示，竞争压力已超越通胀成为首要外部挑战，质量改进（45%）与成本削减（44%）是两大核心投资目标，70% 企业以长期业务影响为投资驱动力，AI/ML 与数字孪生成为技术投资双引擎。报告还预警劳动力缺口到 2030 年将达 790 万人。这与毕马威 2026 零售及消费品行业全球科技报告的结论呼应——49% 企业计划增加 10% 以上的数据领域投入，略高于对 AI 的投入比例（42%）。\n\n### 数据孤岛是最大的隐性成本\n\n毕马威报告指出，大部分零售商和消费品企业积累了丰富的运营与客户数据，但往往处于孤立状态。通过整合关键数据流，企业可在无需重建整个数据平台的前提下，快速提升数据能见度与客户信任。这提示了一条务实路径：与其推倒重来建数据中台，不如先打通最有价值的那几条数据链。\n\n### 2026 至 2030 的落地节奏\n\n行业判断，2026 至 2030 年将是快消行业 AI 应用规模化落地的黄金期。企业需要立足真实业务场景，在技术能力、人机协同、生态建设与可持续发展维度综合布局。那些先把数据、架构和组织机制补齐的企业，才会真正吃到这一轮效率红利。"
+          "title": "制造业数字化转型进入深水区：四类新业态重构生产组织与价值分配",
+          "summary": "个性化定制、网络化协同、服务化延伸、平台化运营正在改变制造业。但转型仍不均衡，消费端数字化快于生产端，装备制造管理数字化快于商业模式创新。",
+          "source": "江西日报 / 大江网（2026-12-06）",
+          "time": "2026-12-14",
+          "content": "## 数字化不再只是设备联网\n\n当前，以个性化定制、网络化协同、服务化延伸、平台化运营为代表的智能制造新业态，正在重构制造业的生产组织逻辑与价值分配格局。过去的数字化项目往往围绕一台设备、一条产线或一个系统展开，现在企业必须回答更上层的问题：订单如何组织、能力如何共享、服务如何收费、产业如何协同。\n\n### 个性化定制：前端热闹，生产端仍需补课\n\n家具、纺织服装和食品是最适合定制化转型的消费品行业，但不少企业仍把数字化集中在电商营销等前端环节，生产端数字化尚未完全激活。真正的定制不是让消费者在线选颜色，而是把设计、打样、排产、采购和交付连成一条柔性链路。特色产业集群可以通过共享打样中心、柔性制造单元和行业级定制平台，降低中小企业转型门槛。\n\n### 网络化协同：从企业内网走向产业链\n\n网络化协同的核心是跨企业共享产能、订单和质量数据。链主企业开放接口和标准，配套企业按同一套节奏生产，才能减少整个产业的等待与返工。若每家企业都建一套孤立的系统，协同不会自动发生，反而会增加重复录入和接口维护成本。\n\n### 服务化延伸：卖设备转向卖可用性\n\n装备制造业产品生命周期长，是向制造加服务转型的理想赛道。给出厂设备加装网联能力，统一数据接口，才能支撑预测性维护和远程运维。商业模式也应从一次性销售转向按可用性、效率或结果收费，但这需要可靠的数据服务能力和长期客户信任。\n\n### 平台化运营：避免为平台而平台\n\n平台化不是把线下业务搬到一个网站，而是沉淀交易、物流、金融和信誉能力，形成可复用的产业服务。对管理部门而言，应分类审视不同行业的成熟度，用共性设施和真实订单推动转型，而不是用同一个模板要求所有企业。制造业数字化的深水区，考验的是流程再造、组织协同和商业模式创新，技术只是使能器。"
         }
       ]
     },
@@ -62,27 +62,27 @@
       "articles": [
         {
           "id": "al-001",
-          "title": "Dify 1.21.0 打通 MCP 与 A2A：个人智能体可直接调用你的工作流",
-          "summary": "Dify 1.21.0 内置 MCP 服务器让 Claude Code、Codex 直接连接工作区，新增可选 A2A 1.0 外部智能体接入、单工具调用上限与 CSV 日志导出，但升级前须处理令牌与 MySQL 破坏性变更。",
-          "source": "AI Agent News / GitHub Dify Releases（2026-12-11）",
-          "time": "2026-12-13",
-          "content": "## 你的工作流，正在成为可被外部智能体调用的能力\n\n2026 年 12 月 11 日，Dify 发布 1.21.0 版本。这次更新的核心关键词是互通：通过默认启用的内置 MCP 服务器，Claude Code、Codex 等个人智能体可以直接发现并运行 Dify 工作区里的工作流、聊天流和智能体，无需再写自定义胶水代码。对企业而言，这意味着沉淀在 Dify 里的业务能力第一次可以被员工自己的 AI 助手随取随用。\n\n### 三个值得关注的新能力\n\n第一，内置 MCP 服务器。MCP 客户端可以触发工作流、聊天流和智能体，支持对长任务轮询或取消，并通过新的文件传输通道传入传出文件。管理 API 现在接受个人访问令牌，覆盖应用、凭证、插件、数据集和文本文档。\n\n第二，自带智能体（Bring your own agent）为可选启用。团队可接入外部 A2A 1.0 智能体，在工作流和聊天流中作为异步步骤运行，但需要专门的 worker_external_agents 服务。\n\n### 两个容易被忽视的破坏性变更\n\n升级前必须处理两件事：一是必须设置匹配且非空的 DIFY_AGENT_API_TOKEN 与 AGENT_BACKEND_API_TOKEN，未设置的令牌现在会返回 HTTP 503 而不是继续放行；二是 MySQL 部署需切换到 READ COMMITTED 隔离级别，并把 binlog_format 设为 ROW 或 MIXED，因为 STATEMENT 模式下写事务会失败。脚本也要从 flask export-app-messages 迁移到 flask export-app-logs。\n\n### 运维层面的三个实用细节\n\n控制台日志现可导出为 CSV，支持筛选、后台处理和 7 天下载窗口。Chatflow Agent 节点新增是否跨轮次保留历史记录的开关，单个工具可设置每次运行的调用上限，避免一个工具在单次运行中疯狂循环烧掉预算。Dify App Builder（用自然语言目标生成工作流草稿）处于 Alpha 且默认关闭。\n\n### 趋势判断\n\n从审批进聊天、追踪进监控、智能体接口标准化这三件事看，2026 年底的 Agent 工具链正从比谁生成得快，转向比谁更好治理、更好集成。对团队而言，升级前务必先建测试工作区验证 token 配置与 MySQL 隔离级别，避免生产环境在升级后返回 503。"
+          "title": "GPT-6.3 持续模式：Agent 从回答一个问题走向承担一个长任务",
+          "summary": "OpenAI 发布 GPT-6.3 Astra，原生理解音视频，并在 Codex 与 Responses API 中提供最长 24 小时的持续模式。竞争焦点正从单次回答质量转向长周期执行、验证与纠偏。",
+          "source": "财联社 / OpenAI 发布信息（2026-12-12）",
+          "time": "2026-12-14",
+          "content": "## 从多轮对话到持续执行\n\n2026 年 12 月 12 日，OpenAI 发布新一代旗舰模型 GPT-6.3 Astra。最受关注的能力不是又一次跑分提升，而是持续模式：在 Codex 和 Responses API 中，模型可以围绕同一个目标自主工作数小时，部分任务甚至超过一天。这意味着 Agent 的交付单位正在从一次回答，变成一个需要规划、调用工具、检查结果并不断纠偏的长任务。\n\n### 长任务为什么难\n\n让模型写一段代码，与让它独立完成一次系统迁移，难度完全不同。长任务包含目标分解、环境操作、状态保存、异常恢复和最终验证。任何一步失败，都可能让后续工作建立在错误前提上。持续模式的价值在于把更多循环留给模型，但风险也在这里——错误会被持续放大，直到触发不可逆的外部动作。\n\n### 官方测试说明了什么\n\nOpenAI 披露，在一组高难度数学研究问题上，给予每题最多 24 小时后，GPT-6.3 得分为 78.5%，高于常规最高推理强度下的 67.3%；在定制 AI 硬件的 KernelGen 测试中，得分也从 60.8% 提升到 76.5%。这些结果支持一个判断：更多时间、工具调用和反馈，确实能改善复杂任务表现。但测试环境仍然受控，不能直接等同于企业生产环境中的可靠性。\n\n### 企业落地的四个护栏\n\n第一，把大任务拆成有验收标准的阶段，每阶段结束都保留人工或自动检查点。第二，对付款、发布、删除、外发等动作设置权限边界和二次确认。第三，记录完整轨迹，包括模型版本、工具调用、输入来源和失败重试。第四，用单次成功任务成本而非单次 Token 价格评估效益，避免 Agent 在重试中悄悄烧穿预算。\n\n### 学习建议\n\n理解这类产品时，不要只问模型有多聪明，要问它如何保存状态、如何验证结果、失败后如何恢复、谁为外部动作负责。长时 Agent 的竞争，最终是运行框架和治理能力的竞争，而不仅是模型参数的竞争。"
         },
         {
           "id": "al-002",
-          "title": "Dify 审批接入 Slack、Teams 与 Lark：人机协同的最后一公里",
-          "summary": "Dify 12 月 9 日更新把人工审批请求送进 Slack、Teams 和飞书，并新增嵌套工作流追踪与 OpenTelemetry 导出，把审查从后台搬到日常聊天工具，缩短工作流运行与治理之间的距离。",
-          "source": "dify.ai / New Runtime / Remio 简报（2026-12-09）",
-          "time": "2026-12-13",
-          "content": "## 审批从后台走到聊天窗口\n\n2026 年 12 月 9 日，Dify 发布更新，为人工审核新增 Slack、Microsoft Teams 和 Lark 三个聊天渠道，与此前的电子邮件并列。在支持交互式消息的聊天工具里，审批人可直接在对话中查看详情并确认；否则点击链接打开审批表单。这一变化看似只是入口调整，实则切中了 AI 工作流落地最容易被忽视的一环——人在回路（human in the loop）。\n\n### 审批要带着依据送达\n\nDify 的 Human Input 更新允许审批请求展示当前值、拟议变更和提出请求的原因，独立表单还能验证接收人身份。这直指一个真实痛点：如果通知里只有一句请批准，审核人看到的就是一个黑箱，审批沦为点确认。只有把当前状态、拟改内容和背景依据一并呈现，审批才是有质量的决策。渠道是否支持交互式消息，决定了能否在对话内完成审批，否则要退回到链接表单。\n\n### 嵌套工作流追踪与可观测性\n\n同期上线的嵌套工作流追踪（Nested Workflow Tracing），把同一嵌套工作流的重复运行按顺序送入外部监控平台，支持 OpenTelemetry 导出应用与智能体轨迹，内置的 Langfuse 集成也升级到 v4 且无需重建既有设置与看板。管理员还能为知识库上传启用安全扫描，OpenAPI 调用可使用带过期时间、可撤销的个人访问令牌。这些变化的共同方向很明确：从追求更快的生成，转向路由、审查和验证智能体的工作。\n\n### 上线前的三条实操建议\n\n第一，先发一条测试审批消息，再检查投递记录里是否有失败或待回复，不要默认聊天平台支持交互式消息。第二，把审批路由到团队日常使用的渠道，把嵌套运行细节送到已经在用的监控栈，减少工具切换。第三，为知识库上传开启安全扫描，为 OpenAPI 调用配置可撤销的短期令牌。\n\n### 值得留意的能力边界\n\n本次更新没有公布任何量化的效率提升数据，Chat 审批目前主要列在社区版，而嵌套追踪、OpenTelemetry 与 Langfuse v4 集成覆盖云版、社区版与企业版。对团队负责人的启示是：审批进聊天缩短了运行与治理之间的距离，但治理质量仍取决于是否把依据和上下文一并送达审核人。"
+          "title": "扣子更名 TRAE 轻量版：Agent 开发平台开始融入编程工具生态",
+          "summary": "扣子自 12 月 11 日起更名为 TRAE 轻量版，原有功能、权益和工作区数据保持不变，会员积分与 TRAE 生态打通。品牌整合背后，是智能体开发与 AI 编程入口的融合。",
+          "source": "北京商报 / 扣子官方公告（2026-12-08）",
+          "time": "2026-12-14",
+          "content": "## 一次品牌整合，三条业务信号\n\n12 月 8 日，扣子官方宣布，从 12 月 11 日起正式升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系。网页、客户端和 App 同步启用新名称，官网迁至 lite.trae.cn，扣子编程迁至 code-lite.trae.cn。对普通用户而言，最直接的变化是入口和品牌；对行业观察者而言，这释放了更值得关注的信号。\n\n### 信号一：智能体开发与编程入口合并\n\n扣子过去以拖拉拽工作流和智能体编排见长，TRAE 则以 AI 编程和开发工具为核心。两者整合后，用户从需求描述、代码生成到工作流发布，有机会在同一个产品生态内完成。Agent 开发正在从独立工具，变成 AI 编程工作流的一部分。\n\n### 信号二：积分和会员体系统一\n\n新售套餐调整为 Lite、Pro、Pro+ 和 Ultra，个人用户可绑定 TRAE 账号，实现积分合并和会员权益互通。这降低了用户在两个产品之间切换的成本，也说明平台希望用统一账户和权益体系提高留存，而不是让每个工具成为孤立订阅。\n\n### 信号三：企业迁移仍需检查配置\n\n官方表示，组织用户的现有功能、已购套餐权益和工作区数据不变，已部署服务和现有 API 地址也不受影响。但部分组织仍需更新办公网白名单、嵌入页面或 SDK 配置；启用单点登录和自定义发布渠道的企业，还要相应调整登录与授权配置。品牌变化虽小，企业运维却不能只改书签。\n\n### 对使用者的建议\n\n过渡期从 2026 年 12 月 11 日持续到 2027 年 1 月 7 日，原网址会自动跳转，首次访问新网址需要重新登录。建议团队在过渡期内完成三件事：确认现有工作流能正常运行，检查 API 和嵌入页面，更新内部文档与培训材料。对 Agent 平台选型者而言，这次整合也提醒我们：工具竞争正在从单点功能转向生态、账户、开发体验和迁移成本的综合竞争。"
         },
         {
           "id": "al-003",
-          "title": "在太空建 AI 数据中心：更环保的方案还是高风险实验",
-          "summary": "随着地面数据中心能耗与散热压力攀升，把 AI 算力搬到太空成为热议话题。支持者看重太阳能与真空散热，质疑者指向发射成本、辐射与维护难题，这是一场理想与工程的博弈。",
-          "source": "BBC News 中文（AI 话题，2026-12-04）",
-          "time": "2026-12-13",
-          "content": "## 一个大胆的设想\n\n把承载 AI 训练与推理的数据中心送上轨道，听起来像科幻，却正在成为产业认真讨论的议题。地面数据中心的用电、用水与散热压力日益逼近极限，而太空似乎提供了诱人的答案：近乎无尽的太阳能、天然的低温环境，以及不占用地面土地的空间。支持者认为，这可能是算力基础设施绿色的下一步。\n\n### 支持者的逻辑：能源与散热\n\n太空论据的核心有两点。其一，轨道上的太阳能阵列可以持续获取高强度光照，理论上能提供稳定且清洁的电力，缓解地面电网的负担。其二，真空环境中的散热虽然不能靠对流，却可以通过辐射把热量排向深空，配合大面积散热板实现被动冷却。对耗电以吉瓦计、散热以万吨冷却塔计的 AI 集群来说，这个想象空间足够大。\n\n### 质疑者的清单：成本与可靠性\n\n工程现实却相当骨感。首先是发射成本，即便按可复用火箭的乐观价格，把成千上万吨设备送入轨道的开支也远超地面机房。其次是辐射，高能粒子会加速芯片和存储器失效，需要昂贵的抗辐射设计或频繁更换硬件。再次是维护，地面数据中心可以随坏随换，轨道上的一次硬件故障可能意味着整批设备报废。此外还有散热悖论——真空中散热只能靠辐射，效率未必优于地面的液冷方案。\n\n### 与地面趋势的对照\n\n值得注意的是，地面数据中心正在液冷与绿电直连上快速演进。2026 年新建项目液冷渗透率大幅提升，冷板式方案份额超过八成，PUE 不高于 1.2、绿电占比不低于 80% 成为硬约束。相比之下，太空方案的工程成熟度还停留在实验阶段。这也解释了为什么多数业内判断认为，太空数据中心更可能先在特种计算、边缘遥感等小规模场景验证，而非直接承接主流大模型训练。\n\n### 理性看待这件事\n\n对技术决策者而言，太空数据中心的价值不在于近期能否替代地面机房，而在于它逼迫我们重新思考算力与能源的关系。真正可落地的绿色算力，短期仍是把绿电直连、液冷散热与算电协同做到极致。把望远镜对准星空可以，但脚下的能效账本仍要认真算。"
+          "title": "Context Mode 走红：Agent 上下文工程从压缩摘要转向按需检索",
+          "summary": "开源项目 context-mode 用本地沙箱和 SQLite FTS5 索引承接工具输出，只把需要的片段送回模型。作者基准称上下文字节中位数减少 99.4%，但该数字尚待独立验证。",
+          "source": "GitHub Agent Digest / 项目 README（2026-12-12）",
+          "time": "2026-12-14",
+          "content": "## 上下文窗口再大，也怕原始输出灌满\n\nAI 编程助手读文件、跑测试、查日志时，一次工具调用可能返回几十甚至上百 KB。即使模型窗口很大，大量原始输出也会挤占空间，导致会话压缩、细节遗忘和成本上升。context-mode 的处理思路很直接：工具输出先不进入模型上下文，而是保存在本地沙箱和 SQLite 索引中，模型需要时再按关键词检索。\n\n### 它不是摘要，而是把输出变成可查资产\n\n传统上下文管理常把长文本摘要成短段落，但摘要会丢失精确信息。context-mode 保留完整输出，只把当前需要的一小段送回上下文。例如从五千条 JSON 记录中找答案，原始数据可以超过一百万字节，最终真正进入上下文的可能只有几百字节。这种按需检索方式，更适合代码、日志和配置等需要精确回溯的任务。\n\n### 99.4% 应该怎样理解\n\n项目 README 的基准显示，在 36 条超过 10KB 的工具输出中，进入上下文的字节数中位数减少 99.4%。但这是作者自己的测试，按字节而非费用计算，也尚未看到独立复现。字节减少不等于成本同比例下降，因为缓存、检索和额外工具调用同样消耗资源。\n\n### 长会话的状态恢复\n\n项目还提供状态快照和恢复机制，在会话压缩后保留关键上下文，并通过搜索找回旧输出。这对长时间调试很有价值，因为 Agent 最容易在任务后期忘记最初约束。上下文工程的目标不是让模型永远不遗忘，而是让遗忘的信息可以被准确找回。\n\n### 实践建议与风险\n\n试用前先检查许可证，该项目采用 ELv2，并非 OSI 标准开源；涉及商业托管服务时尤其需要法务确认。其次，索引质量取决于检索关键词和输出切分方式，切得太粗会浪费窗口，切得太细会漏掉上下文。最后，涉及密钥、客户数据和内部源码时，应确认本地索引的存储位置、访问权限和清理策略。上下文管理的下一站，不是单纯追求更小，而是追求可检索、可恢复和可治理。"
         }
       ]
     },
@@ -93,19 +93,19 @@
       "articles": [
         {
           "id": "el-001",
-          "title": "BBC Listening: Building AI Data Centres in Space",
-          "summary": "BBC 风格科技英语听力：探讨把 AI 数据中心搬到太空的可行性与争议，含完整英文播报稿、重点词汇与听力理解题。",
-          "source": "BBC News 风格改编（科技/环境话题）",
-          "time": "2026-12-13",
-          "content": "## Full Transcript\n\nGood morning, and welcome to World Technology Today. Our lead story this hour: could the future of artificial intelligence be built above our heads?\n\nAs the demand for AI computing power grows, scientists and engineers are looking beyond traditional data centres. These facilities already consume enormous amounts of electricity and water. Now, a small but serious group of researchers is asking whether the answer lies in space.\n\nThe idea is simple to describe, though difficult to build. In orbit, solar panels could collect intense, almost continuous sunlight, providing clean energy on a huge scale. The cold of space might also help with cooling, one of the biggest costs of running powerful computer chips.\n\nBut critics point to serious obstacles. Launching thousands of tonnes of equipment into orbit remains extremely expensive. Radiation can damage sensitive electronics, and a broken server in space is far harder to repair than one in a warehouse on Earth. There is also a cooling paradox: in a vacuum, heat can only escape through radiation, which is not necessarily more efficient than liquid cooling on the ground.\n\nFor now, most experts say the first space-based data centres, if they happen, will be small and experimental. They may serve specialist tasks such as processing satellite images, rather than training the largest AI models. The wider lesson, analysts say, is that the boom in AI is forcing us to rethink the link between computing and energy.\n\n## Full Transcript 中文大意（辅助理解）\n\n随着 AI 算力需求增长，科学家开始把目光投向太空。支持者认为轨道上太阳能丰富、低温有助散热；批评者指出发射成本、辐射损伤和维修困难，且真空散热未必优于地面液冷。多数专家认为太空数据中心短期内只会用于特种小规模任务，真正的启示是迫使人类重新思考算力与能源的关系。\n\n### Key Vocabulary\n\n- data centre（n.）数据中心 — These facilities already consume enormous amounts of electricity and water.\n- orbit（n.）轨道 — In orbit, solar panels could collect intense, almost continuous sunlight.\n- radiation（n.）辐射 — Radiation can damage sensitive electronics.\n- obstacle（n.）障碍 — Critics point to serious obstacles.\n- vacuum（n.）真空 — In a vacuum, heat can only escape through radiation.\n- efficient（adj.）高效的 — It is not necessarily more efficient than liquid cooling on the ground.\n- experimental（adj.）实验性的 — The first space-based data centres will be small and experimental.\n- specialist（adj.）专门的 — They may serve specialist tasks such as processing satellite images.\n\n### Listening Questions\n\n1. According to the report, what are the two main advantages of building data centres in space?\n2. Why might cooling in space be harder than many people expect?\n3. What do most experts believe will be the first practical use of space-based data centres?\n\n### 参考答案（供自测）\n\n1. Abundant, nearly continuous solar energy for clean power, and the cold environment that could help cool powerful chips.\n2. Because in a vacuum heat can only escape through radiation, which is not necessarily more efficient than liquid cooling on Earth.\n3. Small, experimental facilities for specialist tasks such as processing satellite images, rather than training the largest AI models."
+          "title": "BBC Listening: Tiger Recaptured After Nine-Day Search in India",
+          "summary": "BBC 风格新闻听力：印度一只逃脱孟加拉虎经过九天搜捕后被安全捕获，含完整英文播报稿、重点词汇和三道听力理解题。",
+          "source": "BBC News 风格改编（印度/动物保护，2026-12-13）",
+          "time": "2026-12-14",
+          "content": "## Full Transcript\n\nGood morning, and welcome to World News Today. A tiger that escaped from a wildlife rescue centre in southern India has been safely recaptured, bringing a nine-day search operation to an end.\n\nThe twelve-year-old male Bengal tiger, known as T37, disappeared from the Arignar Anna Zoological Park near Chennai on 5 December. The animal had previously been linked to the deaths of two plantation workers, according to local reports.\n\nForest officials used drones fitted with thermal cameras, tracking dogs and teams of forestry workers to search dense woodland. Two trained elephants were also brought in to help the teams move through difficult terrain.\n\nAn attempt to tranquilise the tiger earlier in the week failed when the animal moved into thick bushes after being hit by a dart. Veterinarians and forest staff eventually located it again and safely captured it on Sunday.\n\nLocal authorities said an investigation would examine how the tiger escaped. They also promised to improve security at the rescue centre. Wildlife experts said the operation highlighted the difficulty of managing large animals in facilities close to populated areas.\n\n## Full Transcript 中文大意\n\n印度南部一只十二岁孟加拉虎从野生动物救助中心逃脱，经过九天搜捕后被重新捕获。当局动用热成像无人机、追踪犬、林业人员和两头大象。此前一次麻醉行动因老虎进入密林而未成功。相关部门将调查逃脱原因，并升级设施安全。\n\n### Key Vocabulary\n\n- recapture（v.）重新捕获 — The tiger has been safely recaptured.\n- wildlife rescue centre（n.）野生动物救助中心 — It escaped from a wildlife rescue centre.\n- plantation（n.）种植园 — The animal was linked to two plantation workers.\n- thermal camera（n.）热成像相机 — Drones used thermal cameras to search the woodland.\n- terrain（n.）地形 — Elephants helped teams cross difficult terrain.\n- tranquilise（v.）施镇静剂 — The team tried to tranquilise the tiger.\n- dart（n.）飞镖 — The tiger moved into bushes after being hit by a dart.\n\n### Listening Questions\n\n1. How long did the search operation last?\n2. What equipment did officials use to search for the tiger?\n3. Why did the earlier attempt to capture the tiger fail?"
         },
         {
           "id": "el-002",
-          "title": "BBC Listening: Lululemon Faces Falling Sales, Plans to Exit Footwear",
-          "summary": "BBC 风格商业英语听力：运动服饰品牌 Lululemon 销售与利润下滑、计划退出鞋类业务，含完整英文播报稿、重点词汇与听力理解题。",
-          "source": "BBC World Business Report 风格改编（商业话题，2026-12-08）",
-          "time": "2026-12-13",
-          "content": "## Full Transcript\n\nWelcome to World Business Report. In today's business headlines: athleisure giant Lululemon has reported falling sales and profits, and says it plans to exit its footwear line.\n\nThe Canadian company, best known for its yoga pants, has been a remarkable success story over the past two decades. But in its latest quarter, both revenue and profit came in below analysts' expectations, and shares fell sharply in early trading.\n\nAnalysts say the brand faces growing competition. Rivals have copied its signature stretchy fabrics, while consumers are spending more cautiously in a uncertain economic climate. The company also acknowledged that its recent expansion into footwear had not gained the traction it had hoped for.\n\nIn a statement, Lululemon said it would focus on its core clothing categories and on innovation in its most popular products. It described the decision to exit footwear as part of a broader effort to simplify operations and protect margins.\n\nThe company is not alone. Several consumer brands have recently scaled back ambitious product extensions to return to what they do best. The message to investors is clear: in a tougher market, discipline often matters more than expansion.\n\n## Full Transcript 中文大意（辅助理解）\n\n加拿大运动服饰品牌 Lululemon 最新季度营收和利润均低于分析师预期，股价大跌。竞争加剧、消费谨慎，加之鞋类扩张未达预期，公司宣布退出鞋类业务，回归核心服装品类并简化运营、保护利润率。分析认为，在艰难市场环境下，克制比扩张更重要。\n\n### Key Vocabulary\n\n- athleisure（n.）运动休闲服饰 — Athleisure giant Lululemon has reported falling sales and profits.\n- revenue（n.）营收 — Both revenue and profit came in below analysts' expectations.\n- share（n.）股票/股份 — Shares fell sharply in early trading.\n- competition（n.）竞争 — The brand faces growing competition.\n- traction（n.）进展/吸引力 — The expansion into footwear had not gained the traction it had hoped for.\n- margin（n.）利润率 — The decision aims to simplify operations and protect margins.\n- discipline（n.）自律/克制 — In a tougher market, discipline often matters more than expansion.\n- core（adj.）核心的 — It would focus on its core clothing categories.\n\n### Listening Questions\n\n1. What two financial figures came in below analysts' expectations for Lululemon?\n2. According to analysts, what are the main reasons for the brand's difficulties?\n3. What did Lululemon decide to do with its footwear business, and why?\n\n### 参考答案（供自测）\n\n1. Both revenue and profit came in below analysts' expectations.\n2. Growing competition from rivals copying its fabrics, and consumers spending more cautiously in an uncertain economy.\n3. It decided to exit the footwear line and refocus on core clothing, to simplify operations and protect margins."
+          "title": "BBC Listening: Roman Telescope Reveals First Images of Deep Space",
+          "summary": "BBC 风格科技听力：NASA 罗曼太空望远镜公布首批影像，视野比哈勃和韦布更宽广，含完整英文播报稿、重点词汇与听力理解题。",
+          "source": "BBC News 风格改编（NASA/太空探索，2026-12-07）",
+          "time": "2026-12-14",
+          "content": "## Full Transcript\n\nWelcome to Science Today. NASA has released the first images from the Nancy Grace Roman Space Telescope, offering a vast new view of stars, galaxies and the space between them.\n\nThe telescope reached its first observing position after one hundred days of its five-year mission. NASA says its field of view is about one hundred times wider than that of the Hubble Space Telescope and the James Webb Space Telescope.\n\nOne image shows the Carina Nebula, a giant cloud of gas and dust where stars are being born. Another captures the Large Magellanic Cloud, one of the nearest neighbouring galaxies to our own Milky Way.\n\nScientists say Roman will help investigate why the universe is expanding at an accelerating rate. It will also search for planets outside our solar system and study how galaxies change over time.\n\nThe telescope uses a technique called gravitational microlensing. When a nearby star passes in front of a distant star, its gravity can bend the light and make the distant star appear brighter. A small change in that brightness may reveal an orbiting planet.\n\nNASA officials described the first pictures as a preview of the enormous amount of information Roman will collect in the years ahead.\n\n## Full Transcript 中文大意\n\nNASA 公布罗曼太空望远镜首批影像，展示船底座星云和大麦哲伦云。其视野约为哈勃和韦布望远镜的一百倍。科学家希望用它研究宇宙加速膨胀、寻找系外行星，并通过引力微透镜观测捕捉行星信号。\n\n### Key Vocabulary\n\n- field of view（n.）视野 — Its field of view is much wider than Hubble's.\n- nebula（n.）星云 — The Carina Nebula is a cloud of gas and dust.\n- neighbouring galaxy（n.）邻近星系 — The Large Magellanic Cloud is a neighbouring galaxy.\n- accelerate（v.）加速 — Scientists want to know why the universe is expanding at an accelerating rate.\n- gravitational microlensing（n.）引力微透镜 — Roman will use this technique to search for planets.\n- bend light（v.）弯曲光线 — The gravity of a nearby star can bend light.\n- brightness（n.）亮度 — A change in brightness may reveal an orbiting planet.\n\n### Listening Questions\n\n1. How does Roman's field of view compare with Hubble and Webb?\n2. What are the two space objects described in the images?\n3. How can gravitational microlensing help scientists find planets?"
         }
       ]
     },
@@ -116,27 +116,27 @@
       "articles": [
         {
           "id": "fl-001",
-          "title": "债券基础入门：国债、企业债、可转债与利率的秘密",
-          "summary": "债券是理财四笔钱里稳健钱的核心工具。搞懂国债、企业债、可转债的区别，以及利率与债券价格反向变动的规律，是小白进阶的第一课。",
+          "title": "基金费用全解：申购、赎回、管理费与 A 类 C 类怎么选",
+          "summary": "买基金不只看收益，还要看持有成本。A 类通常收申购费、C 类按日计提销售服务费，持有期限不同，划算程度也不同。",
           "source": "知识点",
           "time": "知识点",
-          "content": "## 债券到底是什么\n\n如果把股票比作买一家公司的部分所有权，债券就是借钱给发行方。你借出本金，对方承诺定期付利息、到期还本金。债券的本质是一张标准化的借条，它有三个关键要素：面值（到期还多少钱）、票面利率（每年付多少利息）、期限（多久还本）。比如一张面值 100 元、票面利率 3%、期限 3 年的债券，意味着你每年拿 3 元利息，三年后拿回 100 元本金。\n\n### 三类债券的风险收益特征\n\n国债由国家信用背书，几乎不会违约，被称为无风险利率的锚，但收益最低，10 年期国债收益率常在 2% 至 3% 区间波动。企业债由公司发行，收益更高但存在违约风险，评级越低的公司债利率越高，这就是信用风险溢价。可转债则是个特殊的杂交品种——它本质是企业债，但赋予持有人在未来按约定价格把债券转换成股票的权利。股价涨时可转债跟着涨，股价跌时它有债券价值托底，这种进可攻退可守的特性让它波动比普通债券大，但比正股小。\n\n### 关键规律：利率与债券价格反向变动\n\n这是债券最反直觉也最重要的一条。当市场利率上升，新发的债券利息更高，手里旧债券的吸引力下降，价格就会下跌；反之利率下降，旧债券变得抢手，价格上涨。可以用一个近似公式理解：债券价格变动幅度约等于负的久期乘以利率变动。久期可以理解成收回本息的平均时间，一只久期 5 年的债券，市场利率上升 1%，价格大约下跌 5%。这就是为什么在加息周期里，长久期债券基金可能亏钱。\n\n### 实战示例\n\n假设你在利率 3% 时买入一只久期 6 年的国债 ETF。若利率随后升到 4%，价格大约下跌 6%，但因为你持有债券期间每年能收到约 3% 的利息，持有一年多的票息收入能对冲掉一部分价格损失。这也是为什么债券基金适合持有一段时间，而非短线进出。\n\n### 常见误区与避坑\n\n误区一，把债券基金当成保本产品。除国债外，债券基金净值会波动，遇到利率上行或信用事件一样会亏。误区二，只看历史收益买长债基金，忽略利率周期位置——在利率低位买入长久期债券，一旦利率反转，回撤可能远超预期。误区三，混淆可转债与国债的风险等级，可转债的波动接近股票，不适合当作稳健配置。对小白而言，从短债基金和国债起步，先理解利率与价格的反向关系，再逐步接触长债和可转债，是更稳妥的路径。"
+          "content": "## 基金收益是毛收益，到手才是真收益\n\n很多小白选基金只看历史收益，却忽略费用。基金费用主要包括申购费、赎回费、管理费、托管费和销售服务费。它们有的在买入时扣除，有的在卖出时收取，有的已经按日计入净值。短期看差异不大，长期积累却会明显影响复利。以 10 万元投资为例，每年多付 1% 的费用，十年后按 5% 毛收益计算，少掉的复利可能接近 1.6 万元。\n\n### A 类与 C 类的核心区别\n\nA 类基金通常收取申购费，但不再每日计提销售服务费；C 类通常不收申购费，但按年计提销售服务费，并可能收取短期赎回费。某只基金的 A 类申购费打一折后为 0.1%，C 类销售服务费为每年 0.6%，这就是一个简化例子。买入 10 万元，A 类先付 100 元；C 类当年计提约 600 元。若只持有几个月，C 类可能更省；若持有两三年，A 类通常更划算。\n\n### 一个实用的比较方法\n\n比较 A、C 两类时，先确认自己的预计持有期限，再算总成本。A 类总成本约为打折后的申购费，加上管理和托管费；C 类总成本约为年销售服务费乘以持有年数，再加上赎回费。真正的盈亏平衡点会随费率和平台优惠变化，不能死记一个固定期限。基金公司费率很高时，C 类未必适合长期；A 类折扣很低时，短期也未必一定贵。\n\n### 赎回费的时间梯度\n\n监管要求对短期赎回设置惩罚性费用，常见安排是持有不足 7 天收取较高赎回费，7 天到 30 天收费较低，超过一定期限后免除。具体以基金合同为准。短线操作不仅增加择时难度，还会被费用反复磨损。\n\n### 常见误区与避坑\n\n误区一，把 C 类当成免费，忽略每年持续计提的销售服务费。误区二，只看申购费，忽略目标持有期限。误区三，频繁更换平台和基金，忘记赎回费与重新申购成本。对小白而言，先确定投资期限，再比较同标的 A、C 类的综合成本，最后选择流动性好的平台，比追逐零费率更可靠。"
         },
         {
           "id": "fl-002",
-          "title": "资产配置基础：股债配比、年龄法则与再平衡",
-          "summary": "资产配置决定了投资组合长期收益的绝大部分来源，远比选对某一只基金重要。用年龄法则确定股债比例，用再平衡纪律锁定收益。",
+          "title": "复利与 72 法则：为什么早点开始，比选对时点更重要",
+          "summary": "复利是收益继续产生收益。72 法则可快速估算本金翻倍时间：10 万元以 6% 年化增长约 12 年翻倍，以 3% 增长则需要约 24 年。",
           "source": "知识点",
           "time": "知识点",
-          "content": "## 为什么配置比选品更重要\n\n有研究指出，投资组合长期收益的波动，九成以上来自资产配置，而非择时或个股选择。资产配置的核心思想很简单：不同资产（股票、债券、现金、黄金等）不会同时涨跌，把它们按比例组合起来，可以在追求收益的同时平抑波动。对小白来说，先把大方向的比例定对，比在几百只基金里挑花眼要有价值得多。\n\n### 股债配比与年龄法则\n\n最经典的入门方法是年龄法则：股票类资产的占比约等于 100 减去你的年龄。30 岁的人可以把 70% 放在股票类资产、30% 放在债券和现金；60 岁的人则反过来，股票降到 40%。逻辑是年轻时人力资本充裕、抗风险能力强，可以多配权益资产博取长期增长；年长后更看重本金安全，逐步降低波动。这只是一个起点，实际还要结合收入稳定性、资金用途和风险承受能力调整。\n\n### 实战示例：一个 30 岁上班族的配置\n\n假设你有 20 万可投资金，按 70/30 配置：14 万投权益类，可以拆成沪深 300 指数基金 8 万、中证 500 指数基金 4 万、海外指数基金 2 万；6 万投稳健类，可以是中短债基金 4 万、货币基金 2 万作为应急。这样既分散了国内市场风格（大盘与小盘），又做了跨市场配置，还保留了流动性。注意这是一套长期框架，不是让你一次性全仓买入——新增资金仍可通过定投逐步到位。\n\n### 再平衡：把纪律变成收益\n\n市场涨跌会打破你设定的比例。如果股票大涨，原本 70/30 可能变成 85/15，组合风险悄然上升。再平衡就是定期（如每半年或每年）把比例调回目标：卖出涨多的权益，补进跌了的债券。这本质是高抛低吸的机械化执行，能帮你克服人性。触发条件可以是固定时间，也可以是偏离目标比例达到某个阈值（如股票占比偏离 5 个百分点）。\n\n### 常见误区与避坑\n\n误区一，把资产配置当一次性动作，配完就不管，导致风险敞口随市场漂移。误区二，盲目照搬年龄法则，忽略自己真实的睡眠质量——如果跌 10% 就睡不着，说明股票比例对你太高，要主动下调。误区三，过度分散，持有十几只高度重叠的基金，看似分散实则重复，管理成本反而上升。真正有效的配置是用少量相关性低的资产覆盖主要风险因子，并坚持再平衡纪律。"
+          "content": "## 复利：让收益也继续工作\n\n单利只按最初本金计算利息，复利则把已经获得的利息继续加入本金。假设本金 10 万元，年化收益 6%，单利十年后是 16 万元；复利十年后约为 17.9 万元。差距来自后几年利息也在产生利息。时间越长，复利曲线越陡，因此理财入门最重要的行动往往不是寻找神奇产品，而是尽早开始并持续投入。\n\n### 72 法则：心算翻倍时间\n\n用 72 除以年化收益率百分比，可以粗略得到本金翻倍所需年数。例如年化 6%，72 除以 6 等于 12 年；年化 3%，则需要约 24 年。这个法则便于理解利率和时间的威力，但它是近似值，且假设收益每年稳定再投入。真实投资有波动，不可能保证每年都拿到固定收益。\n\n### 时间与金额，哪个更重要\n\n每月定投 1000 元，假设年化 6%，连续投入 20 年，累计本金 24 万元，期末金额约为 46 万元；如果只投入 10 年，累计本金 12 万元，期末金额约为 16 万元。十年差距看起来只是多投入 12 万元，但复利让后半段积累显著加速。对年轻人来说，持续投入和足够长的期限，通常比早期投入一大笔钱更可行。\n\n### 一个反直觉的结论\n\n越早开始，并不意味着要一次性承担很高风险。更稳健的方法是：先用应急钱和保障打底，再把长期不用的资金投入符合风险承受能力的组合，通过定投降低择时压力。时间会放大收益，也会放大错误和波动，所以复利必须与风险管理一起使用。\n\n### 常见误区与避坑\n\n误区一，把历史年化收益当成未来保证，尤其看到十年十倍就冲动入场。误区二，为了追求高复利借债投资，忽略本金永久损失的风险。误区三，频繁取出本金，让复利不断中断。复利不是魔法，它只是对耐心、纪律和合理收益的奖励。对小白最实用的目标，是建立一个能长期坚持、成本可控、不被迫清盘的组合。"
         },
         {
           "id": "fl-003",
-          "title": "读懂基金指标：夏普比率、最大回撤、Alpha 与 Beta",
-          "summary": "基金详情页上那些术语到底怎么看？搞懂夏普比率、最大回撤、Alpha、Beta 和年化收益，才能不被漂亮的历史业绩曲线误导。",
+          "title": "退休规划三支柱：社保、企业年金与个人养老金怎么补",
+          "summary": "养老不能只靠社保。基本养老保险是第一支柱，企业年金和职业年金是第二支柱，个人养老金及其他商业养老储备是第三支柱，三者共同决定退休后的收入替代水平。",
           "source": "知识点",
           "time": "知识点",
-          "content": "## 别只看收益率这一个数字\n\n新手挑基金最常犯的错，就是只看近一年收益排行，谁高买谁。但高收益可能只是承担了巨大风险换来的，一次深跌就能抹掉几年涨幅。读懂几个核心指标，才能看清收益背后的代价。\n\n### 年化收益与最大回撤\n\n年化收益是把一段时期的收益换算成每年的平均水平，方便不同期限的产品横向比较，但历史年化不代表未来。最大回撤指从历史最高点到最低点的最大跌幅，它衡量的是最坏情况下你会亏多少。比如一只基金年化收益 15%，但最大回撤达到 40%，意味着你可能要承受账户缩水四成的煎熬。对小白而言，最大回撤往往比收益更重要——它决定了你能不能拿得住。\n\n### 夏普比率：每承担一份风险换来多少收益\n\n夏普比率 =（年化收益 − 无风险利率）÷ 收益率波动率。它衡量的是风险调整后的收益：数值越高，说明每承担一单位波动换来的超额收益越多。一般来说，夏普比率长期在 1 以上算不错，超过 1.5 较为优秀。但要留意，夏普比率依赖历史数据，且对收益率分布有要求，不能单独作为决策依据。\n\n### Alpha 与 Beta：主动管理的成绩单\n\nBeta 衡量基金相对市场基准的波动敏感度。Beta 等于 1，意味着基金和市场同涨同跌；Beta 大于 1 波动比市场大，小于 1 更稳。Alpha 则是扣除市场因素后基金经理创造的超额收益，可以理解为主动管理带来的额外价值。一只指数基金的 Alpha 接近 0、Beta 接近 1，因为它的目标就是复制市场；而一只主动基金如果长期 Alpha 为正，说明经理确实有选股能力。不过 alpha 为正并不容易持续，这也是指数基金受推崇的原因。\n\n### 实战示例\n\n对比两只基金：A 基金年化 18%、最大回撤 45%、夏普 0.8、Alpha 为负；B 基金年化 12%、最大回撤 20%、夏普 1.4、Alpha 为正。表面看 A 收益高，但它用更大风险换来收益，性价比反而不如 B。若你的风险承受能力中等，B 更可能是拿得住、睡得着的选择。\n\n### 常见误区与避坑\n\n误区一，用短期（如三个月）数据算夏普比率和 Alpha，样本太短没有意义，至少要看三到五年。误区二，把高 Beta 当成能力强，牛市里高 Beta 基金涨得猛，熊市里也跌得狠。误区三，忽略指标背后的基准，同一只基金对比不同基准，Alpha 可能完全不同。指标是工具不是答案，把它们和你自己的风险承受能力、投资期限结合起来，才是有意义的判断。"
+          "content": "## 退休规划不是老了以后才想的事\n\n退休规划的核心，是让退休后的收入尽量接近退休前的生活水平。中国人均寿命延长、家庭结构变化，单纯依赖基本养老保险往往不够。常见的三支柱框架是：第一支柱为基本养老保险，第二支柱为企业年金或职业年金，第三支柱为个人养老金和其他商业养老储备。它们不是相互替代，而是逐层补充。\n\n### 三根支柱分别解决什么\n\n基本养老保险覆盖面广，强调公平和基础保障，但待遇通常低于在职收入。企业年金或职业年金由单位和职工共同缴费，待遇与工资、缴费年限和投资运营相关，但并非所有劳动者都能参与。个人养老金由政府政策支持、个人自愿参加，缴费可享受相应税收优惠，资金可购买符合规定的储蓄、理财、基金和保险产品。它更强调个人责任和长期积累。\n\n### 用替代率做一次自我测算\n\n养老金替代率是退休后收入与退休前收入的比例。假设退休前月收入 1 万元，希望替代率达到 70%，即每月需要 7000 元；若基本养老金预计 4000 元，缺口就是 3000 元。接下来再根据企业年金和现有储备估算还能覆盖多少，剩余缺口才通过个人养老金、商业养老险或额外投资补足。先算缺口，再选产品，比盲目追求高收益更重要。\n\n### 个人养老金的账也要算\n\n以每人每年 1.2 万元的常见缴费上限为例，连续缴纳 20 年，仅本金就是 24 万元，尚未考虑投资收益。税收优惠与领取时的税负需要结合个人税率评估，不能只看缴费时省了多少。同时，个人养老金账户更偏长期，临近用钱时应重视流动性，避免全部投入高波动权益资产。\n\n### 常见误区与避坑\n\n误区一，认为有社保就无需其他储备。误区二，把商业保险分红演示当成确定收益。误区三，只看税收优惠，忽略产品费用和风险。误区四，临近退休才提高风险偏好，试图用激进投资追回损失。较稳妥的做法是年轻时增加长期积累，中年检查保障和资产配置，退休前逐步降低波动，让三支柱形成与生活目标匹配的现金流。"
         }
       ]
     },
@@ -147,19 +147,19 @@
       "articles": [
         {
           "id": "ti-001",
-          "title": "液冷从可选项变必选项：三部国标落地，算力基建重构散热规则",
-          "summary": "2026 年新建数据中心液冷渗透率大幅提升，冷板式方案份额超八成。三部液冷国标相继出炉，单机柜功率突破 200kW 时浸没式优势凸显，散热规则正在被重写。",
-          "source": "上证报中国证券网 / 经济参考报（IDCC2026，2026-12）",
-          "time": "2026-12-13",
-          "content": "## 从一成到近乎全部：液冷的一年之变\n\n在 12 月 3 日开幕的 CDCE2026 国际数据中心及云计算展上，一位业内从业者给出了一个惊人的对比：去年新建数据中心采用液冷技术的占比大约只有 10%，到今年几乎已达 100%。在单机柜功率密度不断攀升的背景下，风冷系统的散热极限显现，液冷凭散热效率高、能耗低、空间占用少的优势，从可选项变成了必选项。\n\n### 三条技术路线与主流选择\n\n业内主流液冷技术分为冷板式、浸没式和喷淋式。冷板式液冷在服务器发热部件上安装冷板，通过冷却液带走热量，出于运维成本和机房兼容性考量，它是当下落地最多、应用最广的方案，市场份额超过八成。浸没式把整个服务器浸入绝缘冷却液，散热能力更强，当单机柜功率突破 200kW 时优势凸显，增速有望快于冷板式。喷淋式则是定点喷淋冷却。业内判断，液冷与风冷会长期共存与融合，浸没式的全面普及仍需时日。\n\n### 标准落地扫清规模化障碍\n\n2026 年下半年，继首部液冷国标《数据中心冷板式液冷系统技术规范》发布后，《数据中心冷板式液冷机柜通用规范》《信息技术服务器及存储设备用液冷部件技术规范》也相继出炉，三部标准分别在 2027 年 2 月前后生效。在 12 月 10 日至 11 日举行的第二十一届中国 IDC 产业年度大典上，行业还发布了《数据中心浸没式液冷系统运维指南》等四项团体标准。标准的完善，意味着液冷从各家自定义走向互联互通，规模化部署的工程障碍正在被清除。\n\n### 供需瓶颈的结构性转移\n\n值得关注的是行业瓶颈的变化。分析指出，数据中心行业正经历从芯片约束向电力加基建瓶颈的结构性转移。科智集团数据显示，截至 2026 年 11 月，全国在建及规划算力基础设施项目达 1044 个，总 IT 容量 60GW，备案总投资规模高达 2 万亿元。推理算力占比已超 70%，机房正演变为比拼单位 Token 成本的词元工厂，新建项目 PUE 不高于 1.2、绿电占比不低于 80% 成为硬约束。\n\n### 产业启示\n\n电源解决如何把电高效送到芯片，电力设备解决如何接入和扩容，液冷解决如何带走高密度热量，SOFC 解决电网等不起时如何快速现场供电。对技术管理者而言，理解这条产业链的分工，才能在算力采购与机房规划中做出正确取舍——散热不再是可有可无的配套，而是决定集群能否稳定运行的核心系统。"
+          "title": "Arm 服务器 CPU 寻求第二供应商：先进制程成为云基础设施的隐性瓶颈",
+          "summary": "受台积电先进制程产能紧张影响，三星正争取成为 AWS Graviton 6 和谷歌 Axion 3 的第二供应商，计划采用 2 纳米工艺。云厂商自研芯片的竞争，正从设计延伸到制造与系统协同。",
+          "source": "行业报道 / 芯片供应链（2026-12-01）",
+          "time": "2026-12-14",
+          "content": "## 云厂商自研芯片，也绕不开晶圆代工\n\n过去几年，AWS、谷歌等云厂商自研服务器 CPU，被视为降低通用芯片依赖、优化工作负载成本的重要手段。但 2026 年底的供应链消息提醒我们：芯片设计自主不等于制造自主。受台积电先进制程产能紧张影响，三星正争取成为亚马逊下一代 Graviton 6 和谷歌 Axion 3 的第二供应商，计划采用 2 纳米制程，最早于 2028 年承接量产订单。\n\n### 为什么第二供应商如此重要\n\n一颗服务器 CPU 从架构设计、流片、验证到量产，需要很长周期。如果制造环节只有一家供应商，任何产能波动、交付延迟或良率问题，都可能影响整代产品节奏。引入第二供应商可以分散风险，也能增强云厂商在成本、产能和工艺路线上的议价能力。不过，多供应商也会增加设计规则、IP 核和质量管理复杂度。\n\n### 竞争从核心数量转向整机协同\n\nArm 服务器的真实成本，不只取决于 CPU 本身，还取决于供电、散热、液冷、互连、虚拟化和云平台调度。即使采用相同架构，不同芯片在内存访问、I/O 和能耗上的差异，也会放大到大规模集群。云厂商自研芯片的最终目标，是让硬件与软件栈围绕自己的工作负载共同优化。\n\n### 对国内技术管理的启示\n\n第一，芯片路线图必须与整机和数据中心规划联动，不能只比较峰值算力。第二，供应链评估要覆盖代工、封装、内存、网络和电源，而非只看芯片供应商。第三，软件生态仍是 Arm 服务器普及的关键，工具链、驱动和性能调优决定实际收益。\n\n### 需要保持的清醒\n\n目前相关消息仍属于供应链争取阶段，最终订单和量产安排尚待确认。对行业观察者而言，真正的看点不是某个制程数字，而是云厂商能否建立更有韧性的多元供应体系。未来数据中心的竞争，将是芯片、制造、系统与能源协同的竞争。"
         },
         {
           "id": "ti-002",
-          "title": "算电协同与 800V 直流：智算中心建设进入以芯片定总规时代",
-          "summary": "2026 年前三季度国内新增智算中心项目超 400 个、同比增长逾七成，单个平均投资超 20 亿元。800V 直流供电与绿电直连成为新课题，AIDC 建设逻辑从以机柜功率衡量转向以芯片定总规。",
-          "source": "经济参考报 / 搜狐科技（IDCC2026，2026-12）",
-          "time": "2026-12-13",
-          "content": "## 算力决定上限，电力决定下限\n\n如果说过去评估一个数据中心看的是机柜数量和功率，那么智算时代的评价标准已经改写。中国电子系统工程第二建设有限公司数算中心事业部总架构师王柄森介绍，传统通算时代 IDC 建设围绕可靠性、冗余性展开，重点在电力、暖通等设施；而进入智算时代，AIDC 建设最大的变化是以芯片定总规，而非仅以机柜功率衡量规模。一句行业内的通俗表达是：算力决定数据中心建设的上限，电力决定下限。\n\n### 算电协同为何成为必答题\n\n随着 AIDC 用电需求持续走高，算电协同的必要性日益凸显。绿电直连被视为破解传统电力消纳中时间、空间、经济三重错配的关键。商汤科技大装置事业群技术生态总经理代文斌指出，绿电近两年发展很快，但要真正进入运营闭环，还需跨过可计量、可认证、可交易三道关——如果绿电带来的收益无法计量，对外做成产品时就无从定价；一旦实现运营闭环，绿电将不仅是降本手段，还能成为产生收益的资产。\n\n### 800V 直流供电的新课题\n\n面向算力高密化挑战，800V 直流供电对所有人都是新课题。西门子中国数据中心行业负责人朱诚实判断，工程建设方、运营方与设备厂商都还没有所谓的黄金答案。IDCC2026 大会因此专门发布《智算中心 800V 直流供电系统技术要求》团体标准，试图为这一演进方向提供工程规范指引。传统交流供电在超高功率密度下的损耗和转换效率问题，促使行业重新审视供电架构。\n\n### 一组勾勒体量的数字\n\n科智咨询研究总监张福林解读《中国智算基础设施产业发展报告 2026》时透露，当前中国 AI 生态用户已达 7 亿，日均 Token 调用量跃升至 500 万亿次层级，预计 2026 年中国整体 AI 基础设施投资将达 6000 亿元，新增智算占比近 80%，单机柜功率迈向 30 千瓦至百千瓦级，液冷技术在新建数据中心渗透率超 50%，国产 AI 芯片使用率突破 50%。这些数字勾勒出智算基建的真实体量。\n\n### 展望与提醒\n\n业内判断 2027 年数据中心行业将呈现算力规模持续爆发、算电协同深度融合、液冷全面普及、国产替代加速、算网融合更紧密五大趋势。同时也要清醒：朱诚实指出中国 AI 算力仍有很大需求，两位数增长预计持续到 2030 年，但通用算力存在过剩。对规划者而言，盲目上马通用算力中心风险不小，围绕真实推理需求和绿电资源做精细化布局，才是穿越周期的正道。"
+          "title": "Token 降价 80%，AI 账单为何仍上涨：FinOps 转向单次成果成本",
+          "summary": "Dell 数据显示，过去一年 Token 成本下降约 80%，推理 Token 消耗却增长约 320 倍。企业云成本管理因此从单价思维转向按成功任务核算，并用标签、路由和预算控制 Agent 开销。",
+          "source": "Dell / TechNow（2026-12）",
+          "time": "2026-12-14",
+          "content": "## 单价下降，不等于总账单下降\n\n模型 API 不断降价，但不少企业发现 AI 支出仍在快速增长。Dell 引用的数据称，过去一年 Token 成本下降约 80%，而用于推理的 Token 消耗量激增约 320 倍。Agent 执行任务时需要规划步骤、调用工具、检索资料并在失败后重试，其消耗可能达到普通聊天的十到十五倍。价格弹性刺激了更多使用，总成本自然可能反向上升。\n\n### 从每百万 Token 到每次成功任务\n\n传统 FinOps 关注资源用量和单价，Agent 时代更需要关注成果成本：完成一次合格代码迁移、一次合同审查或一次客服闭环，究竟花了多少钱。若一个便宜模型反复失败、重试，最终成本可能高于一次使用强模型。评价指标应从 Token 数量转向成功率、重试率、人工介入率和单次成果成本。\n\n### 四个可执行的降本杠杆\n\n第一，智能路由。按任务难度选择模型，简单分类、信息提取使用小模型，复杂规划和代码修改使用强模型。第二，标签与分摊。把费用归集到团队、应用、智能体和任务，明确业务负责人。第三，预算与限额。在请求进入模型前设置上限，防止异常循环和突发流量。第四，数据与上下文优化。统一业务定义、减少无效检索和重复读取，降低工具调用浪费。\n\n### 一个成本测算示例\n\n假设某流程每天运行 1000 次，单次平均成本 0.08 元，月成本约 2400 元。若通过模型路由降低 40%，同时把任务成功率从 70% 提高到 90%，单次成功成本会从约 0.114 元降到约 0.035 元，降幅约 69%。这说明优化目标不只是少花钱，还要减少失败任务造成的隐性成本。\n\n### 常见误区\n\n只看供应商报价，忽略重试和人工返工；把降本等同于一律使用最便宜模型；缺少标签，导致成本无法归因；预算设得太死，牺牲业务质量。Agent  FinOps 的本质不是单纯省钱，而是在质量、速度和成本之间找到可度量的平衡点。"
         }
       ]
     },
@@ -170,19 +170,19 @@
       "articles": [
         {
           "id": "bi-001",
-          "title": "六年六座灯塔：合肥经开区如何把单厂效率变成链式转型能力",
-          "summary": "合肥经开区六年诞生六座全球灯塔工厂，覆盖家电、快消、PC、新能源汽车。真正的价值不在单厂降本，而在以联宝为链主、把数字化经验向上下游中小企业传导的经开范式。",
-          "source": "安徽新闻网 / 世界经济论坛灯塔网络",
-          "time": "2026-12-13",
-          "content": "## 六座灯塔背后的系统能力\n\n在合肥经开区，六年时间里诞生了六座全球灯塔工厂：2020 年联合利华合肥工业园实现安徽灯塔零的突破，2023 年海尔两家互联工厂与联宝科技工厂三座同步点亮，2026 年联合利华 FTC 物流运作中心获评供应链韧性灯塔、蔚来新桥二工厂获评客户至上灯塔。六座灯塔覆盖家电、快消、PC、新能源汽车四大赛道，对应世界经济论坛客户至上、生产效率、供应链韧性等多个评价维度。\n\n### 单厂效率的极限样本\n\n走进蔚来先进制造新桥二工厂，90 公里预埋光纤织就工厂数字神经网络，80% 制造场景交由 AI 自主决策。工厂创新松耦合制造模式，让车身生产与用户订单解耦，可支撑 360 万种车辆配置的柔性生产，从订单确认到整车下线最快仅需 14 天。联宝科技工厂则面对超大规模、超级离散、超级速度的挑战，全球每 8 台笔记本电脑就有一台产自这里，80% 订单是 5 台以下的小批量定制需求。海尔卡奥斯智控互联工厂依托虚拟 IE 工程师，把原本 3 至 4 小时的 SOP 编制压缩到 3 秒。\n\n### 从一枝独秀到满园春色\n\n单厂智能化只是起点，更大命题是经验如何外溢。很多地方的灯塔工厂曾陷入创新孤岛困境：龙头企业遥遥领先，上下游中小企业却不愿转、不敢转、不会转。合肥经开区的答案是确立供应链赋能、平台赋能、技术赋能、生态赋能四大路径，不靠行政指令强制改造，而是发挥链主企业的头雁效应。\n\n### 联宝的链主实践\n\n联宝面对碎片化订单，供应商必须跟上其节奏、满足不同型号零部件供应。为此联宝把技术团队与数字化经验向产业链开放，为配套企业做转型指导、打通系统接口。经纬电子是为联宝配套笔记本外壳的中小企业，过去只被动满足交付标准，在联宝开放技术团队、输出改造经验后，主动制定长期数字化升级规划，生产运营模式实现根本性转变。这套打法带动近千家上下游企业推进智改数转网联。\n\n### 可迁移的方法论\n\n对承担数字化转型推进工作的管理者，合肥案例给出三条启示：第一，标杆工厂的价值不在参观，而在把沉淀的经验产品化、组件化后向外输出；第二，链式转型要以链主为抓手，用真实订单压力倒逼配套企业升级，比行政推动更可持续；第三，绿色制造与碳足迹正成为灯塔评价的硬指标，经开区拥有国家级绿色工厂 16 家、省级 25 家，是新制造系统的必要底座。"
+          "title": "纺织厂的 AI 决策大脑：把质检、排缸和订单协同变成三笔经营账",
+          "summary": "中科闻歌工业 AI 决策大脑连接设备与业务系统，用多智能体完成织造质检、印染排缸和贸易理单。典型场景测算显示，缺陷检出率可从约 70% 提升至 98% 以上。",
+          "source": "中科闻歌（2026-12-11）",
+          "time": "2026-12-14",
+          "content": "## 工厂需要的不是看板，而是决策\n\n一台织机出现异常，是否立即停机？一批印染订单，如何兼顾设备、颜色、洗缸和交期？新订单来了，怎样协调库存、采购与产能？这些问题每天影响纺织企业的成本、产量和交付。中科闻歌提出的工业 AI 决策大脑，尝试把设备、人员、生产和经营连接起来，形成感知、理解、推演、决策、执行与反馈的闭环。\n\n### 第一笔账：质量损失\n\n在 100 台织机的典型场景测算中，缺陷检出率可从人工约 70% 提高到 98% 以上，相关用人成本可降低约 50%。需要强调，这是厂商披露的典型场景测算，并非所有工厂都能复制。真正有价值的不是单一识别模型，而是发现异常后能否快速研判、定位原因并协同处置。\n\n### 第二笔账：排产效率\n\n印染排缸要同时考虑颜色承接、设备适配、洗缸需求和交期优先级。传统人工从核单到生成方案约需两小时，智能体可压缩到分钟级。时间缩短的直接收益是减少设备空转和无效洗缸，间接收益是更快响应插单与设备变化。方案还必须可解释、可复核，否则计划员不敢把真实订单交给系统。\n\n### 第三笔账：订单履约\n\n贸易理单跟单智能体以合同为主线，汇集邮件、文件、沟通记录和业务系统数据，关联客户、产品、供应、产能与资金。这使 AI 从信息提取进一步参与履约决策。对多品种、小批量、交期紧的纺织企业，跨环节协同往往比单点自动化更能创造利润。\n\n### 商业落地的关键\n\n此类项目的难点不在演示，而在交付。企业需要统一设备和业务数据接口，梳理排产规则，明确异常时的人工接管边界，并用首批工厂沉淀可复用组件。判断供应商价值，应看第二个、第三个项目是否更快、更便宜、更稳定。AI 进入工厂的核心标准，是能否把质量、排产和履约三笔账算清楚。"
         },
         {
           "id": "bi-002",
-          "title": "从日日顺到美的芜湖：供应链韧性灯塔的中国实践",
-          "summary": "海尔日日顺摘得全球首座大件供应链韧性灯塔，美的厨热芜湖工厂成为全球首座全流程 AI 赋能热水器灯塔。两案例揭示供应链数字化从单点突围走向全链路智能决策的路径。",
-          "source": "中国工业新闻网 / 经济参考报",
-          "time": "2026-12-13",
-          "content": "## 最难数字化的大件物流被攻破\n\n6 月 22 日，世界经济论坛公布第 16 批全球灯塔网络名单，海尔旗下日日顺青岛智慧物流园斩获全球首座大件供应链韧性灯塔，这也是中国物流行业首次有企业获此殊荣。至此海尔累计打造 14 座灯塔工厂，成为全球拥有灯塔工厂数量最多、维度最全的中国企业。\n\n### AI 重塑韧性逻辑\n\n世界经济论坛评审明确指出，供应链韧性的核心不在资产规模，而在能否在市场剧烈波动中保持稳定输出。日日顺园区摒弃人海战术，搭建 AI 智能调度平台，让 AI 代替人工进行核心决策，实现订单履约、仓储运营、车辆调度、承运商竞价全流程的智能决策与动态优化，订单响应效率和全局库存周转率大幅提升，综合运输成本显著降低。这证明大件物流完全可以通过 AI 决策实现敏捷响应。\n\n### 美的芜湖的一盘货实践\n\n美的厨热芜湖工厂是全球第八座美的灯塔工厂，也是全球首座全流程 AI 赋能热水器灯塔工厂。工厂聚焦供应链韧性提升，借助 113 个数字化用例（其中 35% 为 AI 驱动）构建直达消费者的全链路价值链。最具特色的是依托一盘货理念实现 100 多个配送中心的全渠道库存可视——过去库存分散在各级代理商手中、波动大调配难，现在通过系统智能寻源、AI 精准排程，缺货时自动生成最优补货方案，客户下单即可明确交付时间。工厂还通过订单整合、智能运输规划缩短物流周期，总碳排放下降 47%。\n\n### 供需两端的共同命题\n\n这两个案例呼应了全球灯塔工厂的新趋势。世界经济论坛最新名单中，日立诺曼工厂库存压降 50%、订单交付周期缩短 77%，罗克韦尔新加坡工厂人均产能提升 43%、缺陷率下降 35%，国药太极涪陵制药厂批次间质量偏差缩减 33%。这些企业的共性是把分散数据接入统一数字平台，让 AI 在计划、履约、物流环节做前瞻决策。\n\n### 对供应链管理的启示\n\n第一，韧性的度量指标要从资产规模转向响应速度与运营资本管控能力。第二，全渠道库存可视是智能补货的前提，没有一盘货的数据基础，AI 排程就是空中楼阁。第三，从技术输出到本土共创、从单点到集群，是灯塔经验复制的成熟路径。对制造与流通企业而言，供应链数字化的终局不是某个环节的效率最优，而是整条链路在波动中的稳定输出。"
+          "title": "SAP 与 MES 打通的制造业账本：交付周期缩短 25% 靠什么",
+          "summary": "湖南远程新能源商用车打通 SAP、MES 与数字孪生，实现预测性维护、智能排产和视觉质检。案例披露产线效率提升 20%，订单交付周期缩短 25%，年节约工时费 310 万元。",
+          "source": "湘潭在线 / 湖南省工信厅公示（2026-12-12）",
+          "time": "2026-12-14",
+          "content": "## 多品类混线生产，难点在计划与现场脱节\n\n新能源商用车面向多品类、多配置生产，订单结构复杂，设备、物料和工序之间的约束很多。传统计划员依靠 Excel 排产，设备故障后临时调整，质检依赖人工判断，容易出现换型时间长、交付不稳定和质量波动。湖南远程新能源商用车入选湖南省人工智能赋能新型工业化典型应用场景，其核心是打通 SAP、MES 等多系统数据链路。\n\n### 一条贯穿设备到订单的数据链\n\n项目融合物联网、AI 算法和数字孪生，覆盖设备预测性维护、智能排产与机器视觉质检。SAP 提供订单、物料和资源信息，MES 承接计划并记录执行，设备数据则让系统了解真实状态。只有这三类数据对齐，智能排产才能同时考虑订单优先级、设备负荷和物料齐套性。\n\n### 四组值得拆解的结果\n\n案例披露，产线效率提升 20%，设备利用率提高 18%，非计划停机时间减少 15%，质量缺陷识别准确率达到 99.5%，订单交付周期缩短 25%，年节约工时费约 310 万元。这些指标分别对应 throughput、可用性、稳定性、质量和交付，说明收益不是单点提速，而是系统协同。\n\n### 落地中的三个管理动作\n\n第一，主数据和工艺规则必须先统一，否则算法会优化错误的数据。第二，计划员不能退出闭环，智能排产早期应保留人工审核和调整记录，逐步积累可信规则。第三，质检结果要能反馈到工艺和设备，而不是只用于末端拦截，否则系统只增加了一道检查。\n\n### 案例的边界\n\n上述数字来自典型场景公示，具体成效仍受产品组合、订单批量、设备状态和组织执行影响。对同类企业，最值得借鉴的不是直接复制指标，而是先选一个痛点明确的车间，打通订单、工单和设备状态，再逐步扩展。制造业 AI 的商业价值，最终要体现在交付更稳、质量更稳、成本更可控。"
         }
       ]
     },
@@ -193,19 +193,19 @@
       "articles": [
         {
           "id": "ov-001",
-          "title": "DEFA 签署叠加自贸区 3.0 生效：东南亚数字市场迈向规则互认",
-          "summary": "东盟 11 国签署《东盟数字经济框架协议》，预计 2027 年初生效，2030 年数字经济规模有望翻番至 2 万亿美元；同期中国—东盟自贸区 3.0 版生效，首次设立数字经济专章。",
-          "source": "经济日报 / 中国经济网（2026-12-09）",
-          "time": "2026-12-13",
-          "content": "## 从各自为政到规则互认\n\n近日，东盟 11 个成员国在菲律宾马尼拉签署《东盟数字经济框架协议》（DEFA），预计 2027 年初生效。这不仅是全球首个专门聚焦数字经济治理的区域性协定，更标志着东南亚数字化转型从各自为政的碎片式发展，迈入规则互认的系统化集成新阶段。据测算，DEFA 全面实施下，2030 年东盟数字经济规模有望从 1 万亿美元跃升至 2 万亿美元。\n\n### 九大模块构建制度框架\n\n不同于传统自贸协定把电子商务作为附属章节，DEFA 是一部完全独立的区域数字经济治理法典，围绕九大核心领域构建底层制度架构：数字贸易、跨境电子商务、数字支付、数字身份、网络安全、跨境数据流动、竞争政策、新兴议题合作以及人才流动。操作层面，DEFA 推行无纸化贸易与电子单证互认，依托东盟初步成型的二维码跨境支付网络统一支付与发票标准，并建立区域数字身份系统。\n\n### 数据流动：既非绝对自由也非封闭壁垒\n\n跨境数据流动与本地化存储一直是最敏感的博弈点。DEFA 没有照搬西方绝对自由流动模板，也没采取封闭壁垒策略，而是确立可信的跨境数据流动原则：在《东盟数据管理框架》基础上建立统一的个人数据保护与泄露通报机制，禁止无理要求计算设施本地化，同时为公共政策与国家安全保留例外。协议还纳入源代码保护、监管沙盒与 AI 治理伦理准则。考虑到成员国数字基建成熟度差异，DEFA 引入多速前进机制，允许先行国家在数字支付、数字身份等项目上先试，为薄弱国家留缓冲期。\n\n### 与自贸区 3.0 版的呼应\n\n12 月 1 日，《中国—东盟自贸区 3.0 版升级议定书》正式生效，首次设立高水平的数字经济专章。对比两份文本，二者在电子发票、电子支付、无纸化贸易、个人数据保护原则、数字身份互操作及打击网络诈骗等核心议题上高度契合。这意味着企业一旦满足互认基准，便可从单一国家辐射整个东南亚，显著降低交易成本。\n\n### 出海企业的机会与挑战\n\n东南亚有超过 4.8 亿活跃互联网用户，中国与东盟合计超 16 亿。DEFA 落地后，各国对算力基础设施、高速通信、智慧物流与网络安全的需求将呈指数级增长，中国在 5G、算力中心、云计算与大模型应用上有完整产业链优势，形成天然互补。但挑战同样真实：数字基建国别分布不均，跨境数据泄露、算法歧视或支付故障时的执法能力与责任划分仍需磨合。对出海企业而言，合规从单点满足多国要求，变成对接一套互认基准，门槛降低但合规的精细度要求更高。"
+          "title": "APEC 效应催热出海岗位：深圳企业的国际化能力需求正在变化",
+          "summary": "12 月 12 日至 13 日深圳大型招聘会释放海外岗位超 2500 个，覆盖跨境运营、研发、供应链和合规。企业出海正从卖产品转向建设本地运营与服务体系。",
+          "source": "21 世纪经济报道 / 南方财经（2026-12-13）",
+          "time": "2026-12-14",
+          "content": "## 出海岗位释放了怎样的信号\n\n12 月 12 日至 13 日，2026 年秋季大型综合招聘会在深圳举行，超 2500 家用人单位带来超 9.2 万个岗位。主办方透露，本场活动释放海外岗位超过 2500 个，涉及 400 多家企业。岗位不再只有销售，还包括跨境运营、研发、供应链、国际商务和合规。这一变化比单个招聘数字更值得关注。\n\n### 从产品出海到能力出海\n\n过去企业国际化常以经销和出口为起点，组织上只需要少量海外销售。现在，越来越多企业在海外建设研发基地、工厂、算力中心和运营团队，需要本地化管理、跨文化沟通和复杂供应链协同。例如朗坤科技正推进算力出海，面向东南亚、日韩及部分欧洲国家开展算力中心建设与运维；华星恒泰的越南工厂已经运营，并持续扩充工程与生产管理团队。\n\n### 国际化人才的三个层次\n\n第一层是语言与市场能力，能理解当地客户、渠道和文化。第二层是专业交付能力，能把研发、供应链和项目管理制度带到海外。第三层是合规与风险能力，能处理数据、税务、劳动、知识产权和当地政策。企业若只招外语销售，往往难以支撑长期本地运营。\n\n### 深圳的区位优势\n\n深圳市商务局数据显示，2026 年上半年深圳企业在 APEC 其他经济体的实际投资规模，占全市对外投资总额近六成。密集的科技企业、完善的硬件供应链和活跃的跨境服务生态，使深圳成为观察中国企业国际化的重要窗口。\n\n### 对出海企业的建议\n\n不要把海外岗位当作国内岗位的简单复制。招聘前应先明确国家、业务阶段和授权边界，再决定外派、本地招聘或混合团队。对 IT 和数字化企业，尤其需要把数据合规、云部署、客户支持和本地伙伴纳入组织设计。真正的全球化能力，不是能在多少国家签单，而是能否在当地持续交付并形成信任。"
         },
         {
           "id": "ov-002",
-          "title": "从产品输出到技术扎根：中国 AI 智能体抱团出海东南亚",
-          "summary": "明途科技赴马来西亚、新加坡、印尼推进市场、签约、教培三线联动；润建五象云谷把算力封装成可交易产品、已签 2 亿美元跨境订单，中国 AI 出海正从单打独斗转向生态共建。",
-          "source": "每日经济新闻 / 南宁市政府门户网站",
-          "time": "2026-12-13",
-          "content": "## 三线联动：把生意做进当地生态\n\n近期，四川天府新区企业明途科技赴马来西亚、新加坡、印度尼西亚开展海外交流，跳出单纯商务拜访模式，同步推进市场开拓、合作签约、人才培育，推动明途 AI 智能体从产品输出迈向技术扎根。在马来西亚，明途与川渝商会座谈，围绕华侨一人公司、数字展会、跨境教育挖掘合作空间；在新加坡亮相创新科技周；在印尼参与 2026 东盟—中国产业合作论坛。签约环节，明途与马来西亚 Pro tech Info 签署战略合作协议，并在雅加达联合印尼总统大学、印尼国家馆签署谅解备忘录。\n\n### 教培线：最慢也最重的一条\n\n明途出海中最值得关注的，是它把能力嵌进当地人才培养链条：对接马来亚大学洽谈共建 AI 联合实验室，与新加坡理工学院磋商学分互认，与南洋理工大学推进实习、创新创业与 AI 实验室建设。从课程、学分到实习、赛事，这套打法跳出了一次性卖软件的逻辑——当能力体系进入高校人才链，产品在当地的生命力才真正扎根。其技术底座是 WorkBrain 6.5 从单智能体到多智能体群体协同的升级，以及作为协作总线的 WorkHarness。\n\n### 算力即服务：把词元封装成水电\n\n润建股份在南宁建设的五象云谷词元工厂，把算力封装成可交易的标准产品，向东盟客户提供按需使用的服务，就像用水用电一样方便，目前已签订 2 亿美元跨境服务订单。这与东博会展现的趋势一致：中国气象智能预警方案妈祖以菜单式供给、定制化服务实现本地部署，从技术输出转向服务共享；中国—东盟跨境产业大模型、老挝语能源电力行业大模型等集中发布，2026 海外人工智能场景应用合作意向清单覆盖 13 个国家。\n\n### 平台化与集群化成为支撑\n\n第 23 届东博会期间，中国—东盟人工智能产业创新中心（广西）揭牌，AI 出海未来独角兽企业 TOP100 榜单同步发布，标志合作进入平台化、集群化阶段。依托与东盟各国商协会建立的跨境产供链常态化对接机制，中国企业不再单打独斗，实现抱团出海。正如一名参展企业负责人所说：以前是带着技术去找市场，现在是照着清单找客户。\n\n### 出海的方法论沉淀\n\n对中国 IT 与数字化企业，这些案例提供三条可迁移经验：第一，从卖产品到扎根生态，本地化伙伴、人才培养与标准共建缺一不可；第二，把能力封装成按需服务（算力、智能体即服务），比一次性交付更能形成持续收入；第三，借助商会、展会、论坛和官方对接清单降低市场开拓的盲目性。东南亚合规碎片化正在被 DEFA 与自贸区 3.0 版本逐步熨平，窗口期已经打开。"
+          "title": "越南电商产业博览会：中国产业带出海进入平台与本地渠道协同阶段",
+          "summary": "12 月 11 日至 13 日，中国国际电商产业越南博览会在胡志明市举行，集结产业带工厂、电商平台、物流、支付与合规服务商。出海竞争从价格供货转向全链条本地运营。",
+          "source": "中国贸促会商业行业委员会 / 南京市贸促会（2026-11-03）",
+          "time": "2026-12-14",
+          "content": "## 展会名称背后，是出海组织方式的变化\n\n2026 中国国际电商产业越南博览会于 12 月 11 日至 13 日在胡志明市 SKYEXPO 会展中心举行。与一般商品展不同，它把产业带工厂、跨境电商平台、物流、支付、合规认证和本地采购商放在同一场景中。对中国企业而言，去越南不再只是带样品找买家，而是寻找一套覆盖渠道、履约和售后的本地运营方案。\n\n### 产业带出海需要三层能力\n\n第一层是商品与供应链能力，包括稳定品质、快速补货和成本控制。第二层是平台运营能力，包括店铺、内容、直播、广告和用户评价。第三层是本地服务能力，包括越南语客服、退换货、支付、税务和认证。很多企业第一层很强，却在后两层失去利润和口碑。\n\n### 平台与本地渠道同时重要\n\n展会拟邀请 Shopee、Lazada、TikTok 等平台以及零售集团、连锁便利店和区域批发商参与。这提醒企业，越南市场既不能只依赖单一平台流量，也不能用国内电商打法简单复制。不同平台的用户、价格带和促销机制差异很大，线下渠道在食品、日化和家居品类中仍扮演重要角色。\n\n### 服务商生态降低试错成本\n\n跨境物流、海外仓、支付和合规服务商集中参展，意味着中小企业可以借助成熟生态进入市场，而不必一开始就重资产自建。但选择服务商时要核查真实资质、数据权限、结算周期和退出机制，避免被低价承诺绑定。\n\n### 趋势与建议\n\n中国产业带出海正在从铺货模式转向品牌、渠道和供应链协同。较务实的路径是：先选少量适合越南需求的产品，通过一个主平台验证需求，同时对接一两家本地渠道，再决定是否建设本地团队和仓配体系。展会提供的是对接机会，不是市场保证；真正的壁垒仍是产品力、本地化运营和持续服务能力。"
         }
       ]
     },
@@ -216,27 +216,27 @@
       "articles": [
         {
           "id": "pm-001",
-          "title": "风险管理四步法：识别、评估、应对、监控",
-          "summary": "风险管理不是出事后救火，而是识别、评估、应对、监控的闭环。用概率影响矩阵给风险排序，用四策略制定应对，让项目不确定性变得可控。",
+          "title": "干系人管理：用权力—利益矩阵配置沟通投入",
+          "summary": "项目成功不只取决于计划，还取决于关键人物是否支持。用权力—利益矩阵识别高权力高利益者，针对不同象限制定差异化沟通策略。",
           "source": "PMBOK 第七版",
           "time": "知识点",
-          "content": "## 风险是尚未发生的不确定事件\n\n风险指一旦发生会对项目目标产生正面或负面影响的不确定事件。注意风险既可能是威胁也可能是机会。项目管理的目标不是消灭所有风险，而是主动识别、量化并管理它们，把精力集中在最关键的少数上。这套闭环被概括为四步：识别、评估、应对、监控。\n\n### 第一步：识别——把风险摆到台面上\n\n风险识别要尽可能全面，常用方法包括头脑风暴、访谈、核对单、SWOT 分析和根因分析。识别的产物是风险登记册，记录每个风险的描述、类别、可能征兆和潜在应对。关键在于营造说真话的氛围——如果团队成员担心报风险等于唱衰，登记册就会失真。识别应贯穿项目全周期，而非开工时做一次。\n\n### 第二步：评估——用概率影响矩阵排序\n\n不是所有风险都值得投入资源。定性风险分析常用概率影响矩阵：把风险发生概率（如高/中/低）与影响程度（如严重/一般/轻微）交叉，得出风险等级。概率 0.7、影响严重的风险落进红色区，优先处理；概率 0.1、影响轻微的落进绿色区，列入观察名单。定量分析则进一步用预期货币价值（EMV = 概率 × 影响金额）等估算整体敞口，为管理层提供数字依据。\n\n### 第三步：应对——四类策略\n\n对威胁有四种应对策略：规避（改变计划彻底消除风险，如换用成熟技术）、转移（把影响和责任转给第三方，如买保险、固定总价外包）、减轻（降低发生概率或影响，如增加测试、做冗余）、接受（不主动行动，建立应急储备，分被动接受和主动接受）。对机会则对应开拓、分享、提高、接受。每项策略要落到具体行动、责任人和触发条件。\n\n### 第四步：监控——让风险登记册活起来\n\n风险会随项目推进而变化：有的消失，有的概率上升，有的新风险出现。风险监控要定期复盘登记册，跟踪已识别风险的状态、检查应对措施有效性、识别新风险、关闭已过期风险。风险评审应作为固定议程进入周会。\n\n### 实战示例\n\n一个软件项目识别出关键人员离职风险：概率中、影响严重，落入红区。应对策略选择减轻加转移——为关键模块安排双人负责（减轻），并与外包团队签订应急支持协议（转移）。触发条件是核心成员提出离职或连续缺勤两周，一旦触发即启动知识交接和外包支援。这个风险有责任人、有动作、有触发条件，才算真正被管理。\n\n### 常见误区与避坑\n\n误区一，把风险管理当成开工时填的一张表，之后束之高阁。误区二，只关注威胁忽视机会，错过本可争取的收益。误区三，应对策略只写口号（如加强管理），没有责任人、动作和触发条件，等于没做。真正有效的风险管理，是把不确定性转化为可讨论、可量化、可行动的清单，并让它随项目一起呼吸。"
+          "content": "## 干系人管理不是多开会，而是把影响力用在关键处\n\n项目干系人是能影响项目目标、受项目影响或自认为受影响的个人、群体或组织。干系人管理的目标不是让所有人满意，而是识别他们的期望、权力和影响，建立适当参与，降低抵触并争取支持。最常见也最实用的工具是权力—利益矩阵。\n\n### 四个象限，四种策略\n\n高权力、高利益属于重点管理对象，应密切沟通、定期汇报并及时征求意见。高权力、低利益属于令其满意对象，沟通要简洁，聚焦重大风险和决策，避免信息过载。低权力、高利益属于保持告知对象，他们执行和支持项目，需要及时了解进展与变化。低权力、低利益属于监督对象，保持最低限度的信息同步即可。\n\n### 实战示例：上线一套 MES\n\n一家工厂上线 MES，总经理拥有高权力，但只关心投资回报和交付风险，属于令其满意；生产总监既有高权力又受流程变化直接影响，属于重点管理；班组长和操作工利益相关度高但决策权有限，应保持告知并让其参与测试；普通访客则只需在厂区管理规定层面保持知情。若对所有角色都发同样长的周报，总经理看不到重点，一线又觉得信息不足。\n\n### 从分类走向动态管理\n\n干系人的权力和利益会变化。项目初期财务关注预算，上线前 IT 关注安全，试运行阶段一线关注操作便利。因此矩阵不是贴完就结束的标签，而应每月或在关键里程碑重新评估。还要记录每个人当前的支持程度：反对、中立、支持或领导型，并制定转变策略。\n\n### 常见误区与避坑\n\n误区一，把权力大的人当成唯一客户，忽视实际使用者。误区二，把保持告知理解为群发邮件，没有确认对方是否理解。误区三，只在出问题时沟通，导致干系人预期失控。有效做法是为关键干系人明确沟通目的、频率、渠道和责任人，并让每次沟通指向一个决策、风险或行动。"
         },
         {
           "id": "pm-002",
-          "title": "敏捷估算：Story Point、规划扑克与速率追踪",
-          "summary": "Story Point 用相对复杂度而非工时估工作量，规划扑克通过团队共识消解锚定效应，速率追踪让计划回归现实。掌握这三件套，估算才能从拍脑袋变成可预测。",
-          "source": "Scrum Guide / 敏捷实践",
+          "title": "范围管理：用范围基准挡住需求蔓延与镀金",
+          "summary": "范围蔓延是未经控制的需求扩张，镀金是团队主动多做范围外工作。两者都会消耗资源。用需求收集、范围说明书、WBS 和验收标准建立基准，才能控制变化。",
+          "source": "PMBOK 第七版",
           "time": "知识点",
-          "content": "## 为什么不用工时，而用故事点\n\n传统项目管理习惯用小时或人天估工作量，但敏捷估算更推荐故事点（Story Point）：它衡量的是实现一个用户故事所需的相对工作量、复杂度和不确定性，而非绝对时间。背后的原因是，人对绝对时间的估计普遍过于乐观，但对相对大小的判断更准确——说这个任务比那个大一点比说这个任务要 8 小时更容易达成共识。故事点通常用斐波那契数列（1、2、3、5、8、13）打分，刻意的间隔反映估算本身的不确定性越大、数字越粗略。\n\n### 规划扑克：用共识消解锚定效应\n\n规划扑克的流程是：每个团队成员手持一组数字牌，Product Owner 讲解完一个用户故事后，大家同时亮牌。同时亮牌是关键——它避免了先发言者的锚定效应和高估者的从众心理。如果数字差异大（如有人出 3、有人出 13），说明大家对故事的理解不一致，需要展开讨论：为什么你认为这么复杂？往往讨论本身比最终数字更有价值，它能暴露隐藏的需求、技术难点或验收标准分歧。讨论后重新亮牌，直到收敛。\n\n### 速率追踪：让计划回到现实\n\n速率（Velocity）是团队在每个 Sprint 完成的故事点总数。它是估算的校准器：如果团队前三个 Sprint 的速率稳定在 30 点左右，那么下个 Sprint 承诺 30 点就比较现实。规划时把产品待办列表里优先级高的故事按点数依次装进 Sprint，直到接近速率容量。注意速率是团队特有的，不能跨团队比较——不同团队对同样点数的定义不同。速率也不该被用来考核个人，否则会诱发点数膨胀。\n\n### 实战示例\n\n一个 Five 人团队第一次规划：待办列表有登录（3 点）、报表导出（8 点）、权限重构（13 点）。规划扑克时权限重构有人出 5、有人出 13，讨论后发现一半人以为只改前端、另一半知道要动数据库结构，验收标准没写清。澄清后统一为 13 点。这个 Sprint 团队速率是 24 点，于是选择登录加报表导出（11 点）后再加两个小故事，而不是盲目塞满。\n\n### 常见误区与避坑\n\n误区一，把故事点换算成固定工时（如 1 点等于 8 小时），这等于退回绝对估算，还会诱发虚报。误区二，用速率做跨团队横向排名或绩效指标，导致点数通胀和博弈。误区三，Product Owner 或领导先报数，破坏规划扑克的独立性。误区四，追求估算精确度，把大量时间花在争论 3 点还是 5 点——估算的目的是形成共同理解和大致预测，不是精确会计。记住：估算是一种对话，数字只是副产品。"
+          "content": "## 项目失控，常常从这一点那一点开始\n\n范围管理回答三个问题：项目要做什么、不做什么、做到什么程度才算完成。需求蔓延指未经评估和控制的范围扩张，例如客户不断提出新报表、新接口和新审批流程；镀金指项目团队主动增加范围外功能，认为做了总比不做好。两者都会让项目偏离基准，但根源不同。\n\n### 建立范围基准的四层结构\n\n第一层是项目章程，明确目标、高层需求和边界。第二层是需求文件，记录功能、业务规则和不适用场景。第三层是范围说明书，定义交付成果、验收标准和排除项。第四层是 WBS 与 WBS 词典，把范围分解到可管理的工作包。只有范围足够清晰，进度和成本估算才有可靠基础。\n\n### 实战示例：开发一个采购申请模块\n\n最初约定支持普通采购、预算校验、三级审批和基础报表。实施中业务方希望增加紧急采购、拆分订单、移动端和供应商推荐。这些都可以是合理需求，但不能直接塞进当前迭代。项目经理应记录变更，评估对成本、工期、质量和风险的影响，提交决策，再决定纳入当前版本还是进入后续版本。\n\n### 用验收标准减少争议\n\n需求写支持多级审批还不够，应明确最多几级、是否允许跳级、审批人离职怎么办、修改已审批单据如何处理。验收标准越具体，后期争议越少。对软件项目，可以把用户故事、业务规则和可测试的验收条件放在一起，避免开发完成后双方各说各话。\n\n### 常见误区与避坑\n\n误区一，把客户所有想法都当需求，不做价值排序。误区二，团队为了展示能力主动镀金，导致关键功能延期。误区三，只用文档控制范围，没有让决策者真正签字确认。误区四，拒绝一切变更，忽视环境变化。正确姿态是拥抱合理变化，但必须通过影响评估和正式决策。范围管理的本质不是阻止变化，而是让变化有代价、有选择、可追踪。"
         },
         {
           "id": "pm-003",
-          "title": "挣值管理 EVM：用 CPI、SPI、EAC 读懂项目真实健康度",
-          "summary": "挣值管理把范围、进度、成本三者合一，用 PV、EV、AC 三个基础值算出 CPI、SPI 与 EAC，让管理者一眼看出项目是超支还是超前，并预测完工成本。",
-          "source": "PMBOK 第七版 / PMI",
+          "title": "质量管理：QA 与 QC 有什么区别，PDCA 怎么用",
+          "summary": "QA 关注过程是否预防缺陷，QC 关注成果是否满足要求。质量管理不是最后测试，而是质量计划、过程保证、成果控制和持续改进的组合。",
+          "source": "PMBOK 第七版",
           "time": "知识点",
-          "content": "## 把进度和成本放在同一把尺子上\n\n问一个项目经理项目进展如何，他可能回答完成了 60%、花了预算的 70%——但这两个数字往往来自不同口径，无法判断项目到底健康与否。挣值管理（Earned Value Management，EVM）的价值就在于把范围、进度、成本整合起来，用统一的数据回答这个问题。它有三个基础参数：计划价值（PV，计划在此时点应完成工作的预算）、挣值（EV，实际已完成工作的预算）、实际成本（AC，完成这些工作实际花的钱）。\n\n### 四个关键指标\n\n进度偏差 SV = EV − PV，成本偏差 CV = EV − AC。正值代表好于计划，负值代表落后或超支。但绝对值不便比较，于是有了两个指数：进度绩效指数 SPI = EV ÷ PV，成本绩效指数 CPI = EV ÷ AC。SPI 小于 1 表示进度落后，CPI 小于 1 表示成本超支。比如 CPI = 0.9，意思是每花 1 元钱只完成了价值 0.9 元的工作。这两个指数是项目健康度的体温计。\n\n### 预测完工：EAC 与 TCPI\n\n完工估算 EAC（Estimate at Completion）预测项目最终要花多少钱。最常用公式是 EAC = BAC ÷ CPI，其中 BAC 是完工预算——如果当前的成本效率持续下去，总花费就是原预算除以 CPI。若 BAC = 100 万、CPI = 0.9，则 EAC 约 111 万，意味着预计超支 11 万。完工尚需绩效指数 TCPI =（BAC − EV）÷（BAC − AC），表示剩余工作必须以多高的成本效率完成才能守住原预算。TCPI 大于 1 说明要格外努力。\n\n### 实战示例\n\n某项目预算 100 万、工期 10 个月。到第 5 个月，计划完成 50%（PV = 50 万），实际完成 40% 的工作（EV = 40 万），已花费 55 万（AC = 55 万）。计算：SV = 40 − 50 = −10 万，SPI = 0.8，进度落后；CV = 40 − 55 = −15 万，CPI = 40 ÷ 55 ≈ 0.73，严重超支。EAC = 100 ÷ 0.73 ≈ 137 万，若不纠偏，项目将超支约 37 万。这组数字比完成了 40%、花了 55%更有冲击力，也更能驱动决策。\n\n### 常见误区与避坑\n\n误区一，没有可靠的范围基准和挣值规则，EV 就成了主观估算，EVM 全盘失真。误区二，只看 CPI 忽视 SPI，项目可能成本控制得好但严重延期，错过交付窗口。误区三，把 EVM 当成财务记账工具，它本质是预警和预测工具，价值在于早发现趋势、早纠偏。误区四，忽略 CPI 假设的适用性——EAC = BAC ÷ CPI 假设当前效率会持续，若导致超支的一次性因素已消除，就要改用其他公式。对管理者而言，EVM 最大的贡献是让模糊的进展感受变成可沟通的数字。"
+          "content": "## 质量不是检验出来的，但检验不可缺\n\n项目质量管理的目标，是交付成果满足需求并适合使用。很多团队把质量理解为上线前测试，结果问题集中在项目末期，修复成本高。更完整的思路包括质量计划、质量保证和质量控制。QA 与 QC 是最容易被混淆的一对概念。\n\n### QA 与 QC 的区别\n\nQA 关注过程能力，通过流程、标准、审计和评审，预防缺陷产生。例如建立代码评审规范、需求评审清单和测试准入标准，都属于 QA。QC 关注具体成果，通过检查、测试和验收，发现不符合项。例如执行测试用例、检查报表数据、验证设备参数，属于 QC。简单说，QA 让过程更可靠，QC 让结果被验证。\n\n### 实战示例：数据迁移项目\n\n如果只在迁移完成后核对行数，一旦发现字段错误，返工量巨大。QA 可以提前定义字段映射、清洗规则、抽样方法和双人复核机制；QC 则在试迁移时校验总数、金额、编码唯一性和业务样本。两者结合，才能同时降低缺陷发生概率和漏检概率。\n\n### PDCA：小步改进而不是一次到位\n\nPDCA 包括计划、执行、检查、处理。计划阶段确定问题和改进目标，执行阶段在小范围试点，检查阶段用数据验证效果，处理阶段把有效措施标准化，未解决的进入下一轮。例如需求评审遗漏较多，可先在一个项目试点评审清单，统计遗漏数量，再决定是否推广。\n\n### 质量也要算成本\n\n质量成本包括预防成本、评估成本、内部失败成本和外部失败成本。增加评审看似多花时间，却可能减少上线后的返工。项目经理应关注质量水平与成本、进度之间的平衡，而不是追求零缺陷的漂亮口号。\n\n### 常见误区与避坑\n\n误区一，把 QA 完全推给测试团队。误区二，只检查最终成果，不关注过程。误区三，问题修复后不更新标准，导致同类问题反复发生。误区四，用测试通过率替代客户满意度。高质量不是文档最多、流程最重，而是关键需求被稳定实现，问题能被提前发现并持续减少。"
         }
       ]
     }
