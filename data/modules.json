@@ -8,7 +8,7 @@
       "articles": [
         {
           "id": "dn-001",
-          "title": " dynamics365 10.0.50 把 ERP 装进 Work IQ：代理式 ERP 离落地还有几步",
+          "title": "Dynamics 365 10.0.50 把 ERP 装进 Work IQ：代理式 ERP 离落地还有几步",
           "summary": "微软 12 月正式发布 Dynamics 365 财务与运营 10.0.50，把 ERP 数据与业务技能接入 Work IQ，推出可复用的 ERP 商业技能并通过 MCP 服务器对外开放。ERP 正从记录系统转向代理的执行底座。",
           "source": "Microsoft Learn（2026-12）",
           "time": "2026-12-15",
